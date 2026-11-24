@@ -30,7 +30,19 @@ Reparto (constitución III): el tema pone **presentación**; la lógica vive en 
 
 Origen: [auditoría de usabilidad y seguridad del 28/10/2026](Auditoria_web_AFA_Padre_Poveda.pdf) (22 hallazgos, «#N» = número en la auditoría). Se hizo sobre el live link de Local, así que lo de servidor puede no coincidir con producción. Solo entra aquí lo que es del tema; el resto está repartido en las secciones de abajo.
 
-Sin specs del tema pendientes: 014, 015 y 016 están hechas en la rama `backlog-auto-2026-10-28` (tabla «Hecho»). Lo que queda de la auditoría es contenido, plugin o servidor (abajo).
+014, 015 y 016 están hechas (tabla «Hecho»). Lo que queda de la auditoría es contenido, plugin o servidor (abajo). La 013 se amplió después con los estilos del panel visual del plugin-014 (commit `4149b6b`: panel lateral, días como pestañas en móvil y colores por categoría).
+
+### Specs pendientes (revisión del Figma del 25/11/2026)
+Lo que el Figma pide y el tema aún no tiene. Las que dependen del plugin esperan a su spec.
+
+| Spec | Tema | Figma | Depende de |
+|---|---|---|---|
+| 017 | **Newsletter real en el lateral.** El pattern `newsletter` (lateral de noticias) sigue siendo una tarjeta con botón a `/newsletter/` (desviación R8 de la 001). Insertar el bloque de newsletter del plugin (nombre + email + consentimiento) con los estilos de la 011 y dejar el botón solo si el plugin está inactivo | `Aside - Sidebar` 1:70 | plugin-010 ✅ |
+| 018 | **Detalle de evento.** Hero con foto destacada, etiqueta «Evento especial», H1 y entradilla sobre la imagen; columna lateral con la tarjeta «Detalles clave» (bloque `evento-detalles`) y el enlace al mapa como tarjeta; pattern editable «¡Te necesitamos!» (voluntarios). «Compartir evento» sigue fuera (decisión de la 008). Cierra la 008 | `19:2095`, `19:2253` | plugin-019 |
+| 019 | **Píldoras de color por categoría.** Noticias, servicios y extraescolares pintan todas las píldoras con un solo color (desviaciones 004 R6, 009, 012). Consumir la variable de color por término que exponga el plugin, con contraste AA calculado | `20:2742`, `26:3374`, `1:673` | plugin-020 |
+| 020 | **Filtro del calendario.** Píldoras «Festivos / Eventos AFA / Reuniones» sobre el calendario (escritorio y móvil), con estado activo y foco visible | `18:644`, `18:1889` | plugin-021 |
+
+Descartado tras revisar: iconos por enlace del menú móvil (016), barra de resumen fija del configurador (013), scroll infinito de la portada (002 R2): decisiones ya anotadas en sus specs.
 
 **Nota (constitución IV):** ~~las URLs fijas en patterns no se pueden editar sin desvincular el pattern~~ — resuelta en la 014: el destino se elige asignando la plantilla del tema a la página (ver [contrato](specs/014-enlaces-internos/contracts/destinos.md)).
 
@@ -43,6 +55,7 @@ Sin specs del tema pendientes: 014, 015 y 016 están hechas en la rama `backlog-
 - Plantillas `404` y `search` existen en el tema sin frame en Figma: confirmar si hace falta diseño.
 
 ## Peticiones a afa-padre-poveda-core
+- Las peticiones de esta sección ya tienen número en el backlog del plugin: plantilla de evento → plugin-019; cookies → plugin-015; RGPD en formularios → plugin-016; endurecimiento → plugin-017; caducidad de avisos → plugin-018. Nuevas tras el Figma: colores por categoría → plugin-020; filtro del calendario → plugin-021.
 - **Plantilla de evento (spec 008)**: The Events Calendar impone su plantilla de evento en temas de bloques e ignora `single-tribe_events.html`. Para el hero con foto y la tarjeta «Detalles clave» de Figma 19:2095 haría falta que el plugin fuerce la plantilla de bloques del tema para `tribe_events` (o exponga un filtro/bloque que lo haga) y lo documente en el contrato.
 - **Configurador (spec 013)**: pasado al backlog del plugin como specs 013 (filtro de curso, fallo) y 014 (arrastrar y soltar del Figma, con alternativa accesible).
 - **Endurecimiento de WordPress (auditoría #6, #8, #14, #22)**: desactivar XML-RPC (o al menos `system.multicall`) salvo que Jetpack lo necesite; restringir `/wp-json/wp/v2/users` a usuarios autenticados y quitar los usuarios de `wp-sitemap`; quitar el meta `generator`; desactivar los emojis de WordPress (cargan un script y una petición a s.w.org: choca con la constitución VI del tema). Es configuración del sitio, no presentación, por eso va al plugin.
@@ -81,5 +94,7 @@ Hallazgos de la auditoría que no son código. La 014 ya lleva los botones a la 
 Hecho en la rama `backlog-auto-2026-10-27`: 012 → 009 → 011 → 010 → 008 → 013.
 
 Hecho en la rama `backlog-auto-2026-10-28`: 014 → 015 → 016 (auditoría 28/10/2026).
+
+Pendientes del Figma: 017 (no depende de nada) → 018 tras plugin-019 → 019 tras plugin-020 → 020 tras plugin-021.
 
 Siguiente: tareas urgentes de contenido (páginas legales; la página Hazte socio ya existe y los botones llegan a ella) y la petición de consentimiento de cookies al plugin.
