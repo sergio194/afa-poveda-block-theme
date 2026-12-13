@@ -19,3 +19,4 @@ Tema de bloques a medida para la AFA del CEIP Padre Poveda.
 == Créditos ==
 * Inter y Plus Jakarta Sans — SIL Open Font License 1.1 (assets/fonts).
 * Iconos de ubicación, email y tendencia — @wordpress/icons, GPLv2 o posterior.
+* Iconos de comedor, voluntarios, carrera, libro, ludoteca, voz, colaboración, habilidades, check y correo — Material Icons (Google), Apache License 2.0.

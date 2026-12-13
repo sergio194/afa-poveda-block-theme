@@ -25,6 +25,7 @@ Reparto (constitución III): el tema pone **presentación**; la lógica vive en 
 | 014 | Enlaces internos y destinos (auditoría #1, #5, #16, #20): destino por plantilla asignada, enlaces `#` ocultos, comprobador `docs/comprobar-enlaces.sh` | — · [spec](specs/014-enlaces-internos/spec.md) |
 | 015 | Tarjetas robustas ante imagen rota y textos largos (auditoría #10, #11) | `1:259`, `1:1395`, `19:2503` · [spec](specs/015-tarjetas-robustas/spec.md) |
 | 016 | Menú móvil (auditoría #19): cajón izquierdo como parte «Menú móvil», «Hazte socio» arriba, submenús en acordeón | `1:1592` · [spec](specs/016-menu-movil/spec.md) |
+| 021 | Arreglos de la auditoría de diseño del 13/12/2026: iconos, carteles enteros, etiquetas, fichas de Servicios y botones | `1:259`, `26:3374` · [spec](specs/021-arreglos-auditoria-diseno/spec.md) |
 
 ## Por hacer
 

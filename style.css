@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.14
+Version: 0.2.15
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -3969,4 +3969,88 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 }
 .afa-menu-movil__nav .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
 	font-size: var(--wp--preset--font-size--medium);
+}
+
+/* ---------- Arreglos de la auditoría de diseño (021) ---------- */
+
+/* Carteles enteros en portada y ficha de noticia: la misma solución que el archivo de
+   noticias (004), imagen contenida sobre su copia difuminada. Las familias publican
+   carteles con texto y el recorte 16:9 los cortaba. theme.json no expresa capas. */
+.afa-home-aviso-card__media,
+.afa-home-news-card__media,
+.afa-single-media {
+	position: relative;
+	width: 100%; /* sin contenido en flujo, el alto sale del ancho (aspect-ratio) */
+	isolation: isolate;
+	contain: paint;
+	background-color: var(--wp--preset--color--surface-high);
+}
+.afa-home-aviso-card__media a,
+.afa-home-news-card__media a {
+	position: absolute;
+	inset: 0;
+	display: block;
+	z-index: 1;
+}
+.afa-home-aviso-card__media img:not(.afa-news-card__media-bg),
+.afa-home-news-card__media img:not(.afa-news-card__media-bg),
+.afa-single-media img:not(.afa-news-card__media-bg) {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+	width: 100% !important; /* el bloque escribe tamaño y object-fit en línea */
+	height: 100% !important;
+	object-fit: contain !important;
+}
+.afa-home-aviso-card--feature .afa-home-aviso-card__media::after {
+	z-index: 2; /* «Destacado» por encima del cartel */
+}
+
+/* La etiqueta sobre el titular se ajusta a su texto (en noticias ya era así). */
+.afa-servicios-hero__eyebrow,
+.afa-hazte-hero__eyebrow {
+	width: fit-content;
+	max-width: 100%;
+}
+
+/* Fichas de Servicios: imagen a sangre como en Figma 26:3374. La variación afa-card
+   añadía 32 px de relleno alrededor. nowrap: mismo motivo que en las tarjetas de avisos (015). */
+.afa-servicio-card.is-style-afa-card {
+	padding: 0;
+	flex-wrap: nowrap;
+}
+.afa-servicio-card__body {
+	flex-wrap: nowrap;
+}
+/* Sin foto no se reserva el hueco 16:10: queda una franja con la etiqueta. */
+.afa-servicio-card__media:not(:has(img)) {
+	aspect-ratio: auto;
+	min-height: 0;
+	padding: var(--wp--preset--spacing--30);
+}
+.afa-servicio-card__media:not(:has(img)) .afa-servicio-card__tag {
+	position: static !important;
+	width: fit-content;
+}
+
+/* «Leer más» con alto de 44 px, como los botones de theme.json. */
+.afa-home-news-card .afa-home-news-card__more,
+.afa-news-card .afa-news-card__more {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35em; /* inline-flex se come el espacio de la flecha « →» */
+	box-sizing: border-box;
+	min-height: 44px;
+}
+/* Borde de 1 px (no 2 como el contorno de core): se compensa para llegar a 44 px. */
+.afa-extra-dudas__btn-outline .wp-block-button__link {
+	padding-block: 14px;
+}
+
+/* Apiladas en móvil, el alto de la columna se calculaba antes de estirarla (300 px de ancho
+   intrínseco del SVG) y la etiqueta pisaba la ilustración: con ancho definido, coincide. */
+@media (max-width: 781px) {
+	.afa-hazte-hero > .wp-block-column {
+		width: 100%;
+	}
 }

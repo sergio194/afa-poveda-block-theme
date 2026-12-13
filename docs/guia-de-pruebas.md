@@ -30,6 +30,14 @@ Después, a mano:
 
 ---
 
+## 021 · Arreglos de la auditoría de diseño — [spec](../specs/021-arreglos-auditoria-diseno/spec.md)
+
+- [ ] `/hazte-socio-2/`: los seis iconos de «¿Qué hacemos por el cole?», los tres de «¿Cómo puedes ayudar?» y los checks se ven completos.
+- [ ] Portada y una noticia: el cartel se ve entero y «Destacado» queda por encima.
+- [ ] `/servicios-del-ampa/`: fichas sin doble margen; pon una foto en una de ellas y comprueba que llega a los bordes.
+- [ ] Editor del sitio: ningún bloque «no válido» en la portada, la entrada y Hazte socio.
+- [ ] En un iPhone: carteles y botones.
+
 ## 014 · Enlaces internos y destinos — [spec](../specs/014-enlaces-internos/spec.md)
 
 - [ ] Portada: «Hazte socio» (cabecera), «Hazte Socio Ahora» → `/hazte-socio-2/` **sin pasar por una redirección**.

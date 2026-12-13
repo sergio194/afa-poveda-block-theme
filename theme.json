@@ -147,7 +147,7 @@
 					"text": "var(--wp--preset--color--base)"
 				},
 				"spacing": {
-					"padding": { "top": "10px", "bottom": "10px", "left": "24px", "right": "24px" }
+					"padding": { "top": "15px", "bottom": "15px", "left": "24px", "right": "24px" }
 				},
 				"typography": {
 					"fontFamily": "var(--wp--preset--font-family--body)",
@@ -184,6 +184,15 @@
 			}
 		},
 		"blocks": {
+			"core/button": {
+				"variations": {
+					"outline": {
+						"spacing": {
+							"padding": { "top": "13px", "bottom": "13px", "left": "22px", "right": "22px" }
+						}
+					}
+				}
+			},
 			"core/navigation": {
 				"typography": {
 					"fontSize": "var(--wp--preset--font-size--small)",

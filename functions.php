@@ -58,6 +58,9 @@ add_action( 'init', 'afa_poveda_pattern_categories' );
 /**
  * Colección de iconos del tema para el bloque core/icon (WP ≥ 7.1).
  * Aparecen en el listado del editor junto a los de WordPress.
+ *
+ * WordPress solo deja <path> y <polygon> con relleno: borra stroke, <circle> y <rect>.
+ * Los SVG de esta colección tienen que estar dibujados con formas rellenas.
  */
 function afa_poveda_register_icons() {
 	if ( ! function_exists( 'wp_register_icon_collection' ) || ! function_exists( 'wp_register_icon' ) ) {
@@ -322,7 +325,8 @@ function afa_poveda_news_card_media_blur( $block_content, $block ) {
 	if ( ! empty( $block['attrs']['className'] ) ) {
 		$class_name = $block['attrs']['className'];
 	}
-	if ( false === strpos( $class_name, 'afa-news-card__media' ) ) {
+	// Carteles que se muestran enteros: archivo de noticias, portada y ficha (021).
+	if ( ! preg_match( '/(?:^|\s)(?:afa-news-card__media|afa-home-aviso-card__media|afa-home-news-card__media|afa-single-media)(?:\s|$)/', $class_name ) ) {
 		return $block_content;
 	}
 	if ( ! $block_content || false === strpos( $block_content, '<img' ) ) {
