@@ -39,6 +39,14 @@
 
 Los iconos nuevos son de Material Icons (Apache 2.0), anotados en `readme.txt`.
 
+## Ampliación: alta y Servicios
+
+- `patterns/hazte-pertenecer.php` inserta `afa-padre-poveda/alta-socio` si el plugin está activo (contrato §12).
+- Contenido cambiado solo en la base de datos de Local; hay que repetirlo en el stage:
+  - Hazte socio (2495): el bloque del formulario en lugar del texto provisional.
+  - Servicios (1290): el pattern «Servicios — Rejilla desde contenido» en lugar de la rejilla de ejemplo. La consulta excluye 8717 y 8722, dos servicios de prueba «ZZ» que solo tienen esos ids en Local.
+- Los cuatro servicios publicados en Local son datos de demostración (`_afa_demo`): textos, precios y fotos por sustituir.
+
 ## Fuera de alcance
 
-Portada sin imagen, formulario de alta, calendario en móvil, radios de botón, flechas de submenú y contenido.
+Portada sin imagen, calendario en móvil, radios de botón, flechas de submenú y contenido.

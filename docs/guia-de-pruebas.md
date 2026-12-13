@@ -37,6 +37,8 @@ Después, a mano:
 - [ ] `/servicios-del-ampa/`: fichas sin doble margen; pon una foto en una de ellas y comprueba que llega a los bordes.
 - [ ] Editor del sitio: ningún bloque «no válido» en la portada, la entrada y Hazte socio.
 - [ ] En un iPhone: carteles y botones.
+- [ ] Hazte socio: enviar una solicitud con datos «ZZ», ver el mensaje de éxito y los dos correos, y borrar la solicitud. En Local los correos se ven en Mailpit (`http://localhost:10045`): lo asegura `wp-content/mu-plugins/afa-local-sin-correo-real.php`, que no está en este repo ni se despliega. Sin ese archivo, MailPoet puede enviarlos de verdad.
+- [ ] Servicios: cada ficha abre su servicio y no aparece ninguno de prueba.
 
 ## 014 · Enlaces internos y destinos — [spec](../specs/014-enlaces-internos/spec.md)
 

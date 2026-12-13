@@ -4,16 +4,13 @@
  * Slug: afa-poveda/hazte-pertenecer
  * Categories: call-to-action, afa-poveda
  * Keywords: cuota, formulario, socio
- * Description: Cuota, beneficios y hueco para el formulario del plugin. Sustituye el fallback por el bloque del plugin de formularios.
+ * Description: Cuota, beneficios y formulario de alta de socio del plugin. Sin el plugin activo muestra un enlace a Contacto.
  *
  * @package afa-poveda
  */
 
-/*
- * La junta debe sustituir el contenido de .afa-hazte-form por el bloque/shortcode
- * del plugin de formularios (campos: Nombre tutor/a, DNI/NIE, Email, privacidad).
- * No añadir <form> HTML ni inputs decorativos que no envían.
- */
+// Con el plugin activo, el formulario real (contrato §12). Sin él, un enlace a Contacto.
+$plugin_activo = function_exists( 'afa_padre_poveda_core_contract_version' );
 ?>
 <!-- wp:group {"align":"wide","anchor":"pertenecer","className":"afa-hazte-pertenecer","style":{"border":{"radius":"16px"},"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide afa-hazte-pertenecer" id="pertenecer" style="border-radius:16px"><!-- wp:columns {"className":"afa-hazte-pertenecer__cols","style":{"spacing":{"blockGap":{"top":"0","left":"0"}}}} -->
@@ -56,15 +53,15 @@
 <h3 class="wp-block-heading has-heading-font-family has-large-font-size"><?php esc_html_e( 'Solicitud de alta', 'afa-poveda' ); ?></h3>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph {"textColor":"contrast-muted"} -->
-<p class="has-contrast-muted-color has-text-color"><?php esc_html_e( 'El formulario de inscripción se activa con el plugin de formularios del sitio. Mientras tanto, puedes escribirnos desde Contacto.', 'afa-poveda' ); ?></p>
+<?php if ( $plugin_activo ) : ?><!-- wp:afa-padre-poveda/alta-socio /--><?php else : ?><!-- wp:paragraph {"textColor":"contrast-muted"} -->
+<p class="has-contrast-muted-color has-text-color"><?php esc_html_e( 'Para darte de alta, escríbenos desde la página de contacto.', 'afa-poveda' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button -->
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contacto/"><?php esc_html_e( 'Ir a Contacto', 'afa-poveda' ); ?></a></div>
 <!-- /wp:button --></div>
-<!-- /wp:buttons -->
+<!-- /wp:buttons --><?php endif; ?>
 
 <!-- wp:paragraph {"textColor":"contrast-muted","fontSize":"small"} -->
 <p class="has-contrast-muted-color has-text-color has-small-font-size"><?php esc_html_e( 'Tras enviar la solicitud recibirás por email las instrucciones de pago y la información del carnet digital.', 'afa-poveda' ); ?></p>
