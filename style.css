@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.15
+Version: 0.2.16
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -2847,8 +2847,7 @@ textarea.afa-core-form__control {
 }
 .afa-core-calendario__evento {
 	display: block;
-	overflow: hidden;
-	padding: 0 var(--wp--preset--spacing--20);
+	padding: 2px var(--wp--preset--spacing--20);
 	border-left: 4px solid var(--afa-core-evento-color, var(--wp--preset--color--primary));
 	background-color: var(--wp--preset--color--surface-container);
 	color: var(--wp--preset--color--contrast);
@@ -2856,8 +2855,99 @@ textarea.afa-core-form__control {
 	font-weight: 600;
 	line-height: 1.4;
 	text-decoration: none;
-	text-overflow: ellipsis;
-	white-space: nowrap;
+	overflow-wrap: anywhere; /* el nombre entero, en las líneas que haga falta (022) */
+	hyphens: auto;
+	hyphenate-limit-chars: 10 4 4; /* solo se parten palabras largas */
+}
+
+/*
+ * Calendario por semanas (022): por debajo de 1024 px las celdas no dan para el nombre del evento.
+ * Se mantiene la rejilla del mes y los eventos de cada semana bajan a una lista a todo el ancho,
+ * con su día delante. El día sale de la columna (nth-child) porque el marcado no lo lleva.
+ */
+@media (max-width: 1023px) {
+	.afa-core-calendario__tabla,
+	.afa-core-calendario__tabla thead,
+	.afa-core-calendario__tabla tbody {
+		display: block;
+	}
+	.afa-core-calendario__tabla tr {
+		display: grid;
+		grid-template-columns: repeat(7, minmax(0, 1fr));
+	}
+	.afa-core-calendario__tabla th {
+		padding-inline: 0;
+		font-size: var(--wp--preset--font-size--x-small);
+	}
+	.afa-core-calendario__dia {
+		display: contents;
+	}
+	.afa-core-calendario__numero,
+	.afa-core-calendario__hoy {
+		grid-row: 1;
+		grid-column: var(--afa-dia);
+	}
+	.afa-core-calendario__numero {
+		min-height: 3rem;
+		padding: var(--wp--preset--spacing--20);
+		border-top: 1px solid var(--wp--preset--color--outline);
+		text-align: center;
+	}
+	.afa-core-calendario__dia + .afa-core-calendario__dia .afa-core-calendario__numero {
+		border-left: 1px solid var(--wp--preset--color--outline);
+	}
+	.afa-core-calendario__dia.is-outside .afa-core-calendario__numero {
+		background-color: var(--wp--preset--color--surface-container);
+	}
+	.afa-core-calendario__dia.is-today .afa-core-calendario__numero {
+		outline: 2px solid var(--wp--preset--color--primary);
+		outline-offset: -2px;
+		background-color: var(--wp--preset--color--primary-soft);
+	}
+	.afa-core-calendario__hoy {
+		align-self: end;
+		padding-bottom: 4px;
+		line-height: 1.2;
+		text-align: center;
+	}
+	.afa-core-calendario__dia:has(.afa-core-calendario__eventos) .afa-core-calendario__numero {
+		font-weight: 700;
+		text-decoration: underline 3px var(--wp--preset--color--primary);
+		text-underline-offset: 5px;
+	}
+	.afa-core-calendario__eventos {
+		grid-column: 1 / -1;
+		grid-template-columns: 2.5rem minmax(0, 1fr);
+		margin: 0;
+		padding: var(--wp--preset--spacing--20);
+		border-top: 1px solid var(--wp--preset--color--outline);
+	}
+	.afa-core-calendario__eventos::before {
+		content: var(--afa-dia-nombre);
+		grid-column: 1;
+		grid-row: 1;
+		align-self: center;
+		font-size: var(--wp--preset--font-size--small);
+		font-weight: 700;
+	}
+	.afa-core-calendario__eventos > li {
+		grid-column: 2;
+	}
+	.afa-core-calendario__evento {
+		display: flex;
+		align-items: center;
+		min-height: 2.75rem; /* objetivo táctil ≥ 44 px */
+		padding-inline: var(--wp--preset--spacing--30);
+		font-size: var(--wp--preset--font-size--small);
+		hyphens: manual;
+	}
+	.afa-core-calendario__dia:nth-child(1) { --afa-dia: 1; --afa-dia-nombre: "Lun"; }
+	.afa-core-calendario__dia:nth-child(2) { --afa-dia: 2; --afa-dia-nombre: "Mar"; }
+	.afa-core-calendario__dia:nth-child(3) { --afa-dia: 3; --afa-dia-nombre: "Mié"; }
+	.afa-core-calendario__dia:nth-child(4) { --afa-dia: 4; --afa-dia-nombre: "Jue"; }
+	.afa-core-calendario__dia:nth-child(5) { --afa-dia: 5; --afa-dia-nombre: "Vie"; }
+	.afa-core-calendario__dia:nth-child(6) { --afa-dia: 6; --afa-dia-nombre: "Sáb"; }
+	.afa-core-calendario__dia:nth-child(7) { --afa-dia: 7; --afa-dia-nombre: "Dom"; }
 }
 
 /* Próximos eventos. */
@@ -3043,17 +3133,6 @@ textarea.afa-core-form__control {
 	.afa-calendario__cols > .wp-block-column {
 		flex-basis: 100% !important;
 		width: 100%;
-	}
-	.afa-core-calendario__dia {
-		height: 4rem;
-		padding: 2px;
-	}
-	.afa-core-calendario__evento {
-		font-size: 0; /* en móvil solo la marca de color; el nombre sigue accesible */
-		min-height: 0.5rem;
-	}
-	.afa-core-calendario__evento::before {
-		content: "";
 	}
 }
 

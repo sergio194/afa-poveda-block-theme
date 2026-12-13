@@ -8,6 +8,7 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Corregido
+- Calendario escolar (022): por debajo de 1024 px los eventos de cada semana se leen enteros en una lista bajo sus días; los días de la semana ya no se parten; en escritorio los nombres de los eventos ocupan las líneas necesarias en vez de cortarse.
 - El pattern «Hazte Socio — Cómo pertenecer» incluye el formulario de alta del plugin; sin el plugin, un enlace a Contacto (021).
 - Arreglos de la auditoría de diseño del 13/12/2026 (021): iconos de la colección redibujados con formas rellenas (WordPress borraba los trazos y salían vacíos); carteles enteros en la portada y en la ficha de noticia; etiquetas de Servicios y Hazte socio ajustadas a su texto; fichas de Servicios con imagen a sangre y sin hueco gris cuando no hay foto; botones de 44 px de alto.
 - Menú móvil (016, auditoría #19): cajón lateral izquierdo según Figma MENU con «Hazte socio» arriba, buscador y submenús en acordeón (lógica de core, sin JS propio).

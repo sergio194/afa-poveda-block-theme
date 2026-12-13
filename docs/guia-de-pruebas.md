@@ -30,6 +30,15 @@ Después, a mano:
 
 ---
 
+## 022 · Calendario legible en móvil — [spec](../specs/022-calendario-movil/spec.md)
+
+- [ ] `/calendario-escolar/` en un móvil: cada evento sale bajo su semana, con el día delante y el nombre entero; al tocarlo abre su ficha.
+- [ ] Un mes sin eventos muestra solo la rejilla.
+- [ ] En escritorio, un evento de nombre largo se lee entero dentro de su día.
+- [ ] Con VoiceOver en un iPhone: se entiende qué día es cada evento.
+
+---
+
 ## 021 · Arreglos de la auditoría de diseño — [spec](../specs/021-arreglos-auditoria-diseno/spec.md)
 
 - [ ] `/hazte-socio-2/`: los seis iconos de «¿Qué hacemos por el cole?», los tres de «¿Cómo puedes ayudar?» y los checks se ven completos.
