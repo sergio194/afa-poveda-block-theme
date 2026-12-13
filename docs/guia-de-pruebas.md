@@ -30,6 +30,14 @@ Después, a mano:
 
 ---
 
+## 023 · Detalles de diseño — [spec](../specs/023-detalles-diseno/spec.md)
+
+- [ ] En un portátil pequeño (1024–1200 px): el menú y «Hazte socio» caben en una línea y las flechas abren los submenús con clic y con teclado.
+- [ ] `/sobre-nosotros/` en un móvil: las vocalías son una lista compacta de nombres; con una foto puesta, la foto se ve.
+- [ ] Editor: al cambiar el color de un texto solo salen los colores de la web. Las noticias antiguas con color propio lo conservan.
+
+---
+
 ## 022 · Calendario legible en móvil — [spec](../specs/022-calendario-movil/spec.md)
 
 - [ ] `/calendario-escolar/` en un móvil: cada evento sale bajo su semana, con el día delante y el nombre entero; al tocarlo abre su ficha.

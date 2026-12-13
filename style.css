@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.16
+Version: 0.2.17
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -2431,7 +2431,7 @@ textarea.afa-core-form__control {
 	min-height: 2.75rem;
 	padding: var(--wp--preset--spacing--30) var(--wp--preset--spacing--60);
 	border: 0;
-	border-radius: 8px;
+	border-radius: var(--wp--preset--border-radius--medium);
 	background-color: var(--wp--preset--color--primary);
 	color: var(--wp--preset--color--base);
 	font: inherit;
@@ -2584,7 +2584,7 @@ textarea.afa-core-form__control {
 .mailpoet_form .mailpoet_submit {
 	min-height: 2.75rem;
 	border: 0;
-	border-radius: 8px;
+	border-radius: var(--wp--preset--border-radius--medium);
 	background-color: var(--wp--preset--color--primary);
 	color: var(--wp--preset--color--base);
 	font: inherit;
@@ -3106,7 +3106,7 @@ textarea.afa-core-form__control {
 	--tec-font-family-base: var(--wp--preset--font-family--body);
 }
 .tribe-events-single {
-	max-width: 1120px;
+	max-width: var(--wp--style--global--wide-size);
 	margin-inline: auto;
 	padding: var(--wp--preset--spacing--50) var(--wp--preset--spacing--40);
 }
@@ -3713,7 +3713,7 @@ textarea.afa-core-form__control {
 	width: 100%;
 	padding: 0.75rem 1.25rem;
 	border: none;
-	border-radius: var(--wp--preset--border-radius--small, 8px);
+	border-radius: var(--wp--preset--border-radius--medium);
 	background: var(--wp--preset--color--primary);
 	color: var(--wp--preset--color--base);
 	font-weight: 600;
@@ -4131,5 +4131,62 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 @media (max-width: 781px) {
 	.afa-hazte-hero > .wp-block-column {
 		width: 100%;
+	}
+}
+
+/*
+ * Detalles de la auditoría de diseño (023). theme.json no expresa el botón de submenú de core,
+ * el hueco entre secciones de una sola plantilla ni variantes por ancho de pantalla.
+ */
+/* Flecha de submenú: core la deja en 8 × 8 px. Solo en la barra; el cajón móvil tiene la suya. */
+.afa-header .wp-block-navigation:not(.afa-menu-movil__nav) .wp-block-navigation-submenu__toggle {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 1.5rem;
+	height: 2.75rem;
+	margin: 0 -0.5rem 0 0; /* el hueco entre ítems ya separa */
+	border-radius: var(--wp--preset--border-radius--small);
+}
+.afa-header .wp-block-navigation:not(.afa-menu-movil__nav) .wp-block-navigation-submenu__toggle svg {
+	width: 0.75rem;
+	height: 0.75rem;
+	margin: 0;
+}
+
+/* Entre 1024 y 1199 px el menú completo no cabía y el botón «Hazte socio» se partía en dos líneas. */
+@media (min-width: 1024px) and (max-width: 1199px) {
+	.afa-header .wp-block-navigation:not(.afa-menu-movil__nav) .wp-block-navigation__container {
+		column-gap: 14px;
+	}
+	.afa-header .wp-block-site-logo img {
+		width: 168px;
+	}
+	.afa-header .wp-block-group:has(> .wp-block-navigation) {
+		gap: var(--wp--preset--spacing--30);
+	}
+	.afa-header .afa-header__actions {
+		gap: var(--wp--preset--spacing--20);
+	}
+}
+
+/* Hazte socio: más aire entre secciones que dentro de ellas. */
+.afa-hazte > .wp-block-post-content > * + * {
+	margin-block-start: var(--wp--preset--spacing--80) !important;
+}
+
+/* Organigrama en móvil: 16 tarjetas con la misma silueta y la misma palabra «Vocal» ocupaban dos
+   pantallas. Quedan los nombres bajo el título «Vocales»; si alguien tiene foto, se ve. */
+@media (max-width: 781px) {
+	.afa-organigrama__vocales {
+		gap: var(--wp--preset--spacing--20);
+	}
+	.afa-organigrama__card--vocal {
+		justify-content: center;
+		padding: var(--wp--preset--spacing--30) var(--wp--preset--spacing--20) !important;
+	}
+	.afa-organigrama__card--vocal .afa-organigrama__avatar:has(img[src*="avatar-placeholder"]),
+	.afa-organigrama__card--vocal p.has-small-font-size {
+		display: none;
 	}
 }

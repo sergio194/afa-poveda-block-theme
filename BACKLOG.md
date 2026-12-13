@@ -27,6 +27,7 @@ Reparto (constitución III): el tema pone **presentación**; la lógica vive en 
 | 016 | Menú móvil (auditoría #19): cajón izquierdo como parte «Menú móvil», «Hazte socio» arriba, submenús en acordeón | `1:1592` · [spec](specs/016-menu-movil/spec.md) |
 | 021 | Arreglos de la auditoría de diseño del 13/12/2026: iconos, carteles enteros, etiquetas, fichas de Servicios y botones | `1:259`, `26:3374` · [spec](specs/021-arreglos-auditoria-diseno/spec.md) |
 | 022 | Calendario escolar legible en móvil y tableta, y nombres de evento completos en escritorio | `18:644`, `18:1889` · [spec](specs/022-calendario-movil/spec.md) |
+| 023 | Detalles de la auditoría de diseño: flechas de submenú, cabecera a 1024–1199 px, radios, anchos, Hazte socio, organigrama en móvil y colores del editor | — · [spec](specs/023-detalles-diseno/spec.md) |
 
 ## Por hacer
 

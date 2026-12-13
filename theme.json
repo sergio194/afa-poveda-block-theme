@@ -12,6 +12,9 @@
 			]
 		},
 		"color": {
+			"custom": false,
+			"customGradient": false,
+			"customDuotone": false,
 			"defaultPalette": false,
 			"defaultGradients": false,
 			"defaultDuotone": false,
