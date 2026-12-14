@@ -13,6 +13,6 @@ $plugin_activo = function_exists( 'afa_padre_poveda_core_contract_version' );
 ?>
 <!-- wp:group {"className":"afa-contacto__card","layout":{"type":"default"}} -->
 <div class="wp-block-group afa-contacto__card"><?php if ( $plugin_activo ) : ?><!-- wp:afa-padre-poveda/contacto /--><?php else : ?><!-- wp:paragraph -->
-<p><?php esc_html_e( 'Para contactar con la AFA escríbenos a', 'afa-poveda' ); ?> <a href="mailto:info@afapadrepoveda.org">info@afapadrepoveda.org</a>.</p>
+<p><?php esc_html_e( 'Para contactar con la AFA escríbenos a', 'afa-poveda' ); ?> <a href="mailto:ampapoveda.madrid@gmail.com">ampapoveda.madrid@gmail.com</a>.</p>
 <!-- /wp:paragraph --><?php endif; ?></div>
 <!-- /wp:group -->

@@ -17,7 +17,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center","textColor":"primary","style":{"typography":{"fontWeight":"600"}}} -->
-<p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600"><a href="mailto:info@afapadrepoveda.org"><?php esc_html_e( 'Escríbenos a info@afapadrepoveda.org', 'afa-poveda' ); ?></a></p>
+<p class="has-text-align-center has-primary-color has-text-color" style="font-weight:600"><a href="mailto:ampapoveda.madrid@gmail.com"><?php esc_html_e( 'Escríbenos a ampapoveda.madrid@gmail.com', 'afa-poveda' ); ?></a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"align":"center","textColor":"contrast-muted"} -->

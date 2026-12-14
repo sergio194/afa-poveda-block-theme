@@ -16,11 +16,11 @@
 
 <!-- wp:group {"className":"afa-contacto__dato afa-contacto__dato--pin","layout":{"type":"default"}} -->
 <div class="wp-block-group afa-contacto__dato afa-contacto__dato--pin"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"600"}}} -->
-<p style="font-weight:600"><?php esc_html_e( 'Dirección', 'afa-poveda' ); ?></p>
+<p style="font-weight:600"><?php esc_html_e( 'Oficina de la AFA', 'afa-poveda' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><?php esc_html_e( 'Calle de Alfonso XII, 58, 28014 Madrid', 'afa-poveda' ); ?></p>
+<p><?php esc_html_e( 'Planta baja del colegio, junto al portón de la calle Luis Larrainza, Madrid', 'afa-poveda' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -30,7 +30,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><a href="mailto:info@afapadrepoveda.org">info@afapadrepoveda.org</a></p>
+<p><a href="mailto:ampapoveda.madrid@gmail.com">ampapoveda.madrid@gmail.com</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -40,7 +40,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"fontSize":"small"} -->
-<p class="has-small-font-size"><?php esc_html_e( 'Lunes y martes: 16:00 - 17:15', 'afa-poveda' ); ?><br><?php esc_html_e( 'Viernes: 16:00 - 17:30', 'afa-poveda' ); ?></p>
+<p class="has-small-font-size"><?php esc_html_e( 'Lunes y martes: 16:00 - 17:15', 'afa-poveda' ); ?><br><?php esc_html_e( 'Jueves: 8:45 - 9:15', 'afa-poveda' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

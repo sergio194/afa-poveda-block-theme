@@ -26,7 +26,7 @@
 
 <!-- wp:social-link {"url":"#","service":"facebook"} /-->
 
-<!-- wp:social-link {"url":"mailto:info@afapadrepoveda.org","service":"mail"} /--></ul>
+<!-- wp:social-link {"url":"mailto:ampapoveda.madrid@gmail.com","service":"mail"} /--></ul>
 <!-- /wp:social-links --></div>
 <!-- /wp:column -->
 
@@ -59,11 +59,11 @@
 
 <!-- wp:group {"className":"afa-footer__contact","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group afa-footer__contact"><!-- wp:paragraph {"className":"afa-icon afa-icon--pin"} -->
-<p class="afa-icon afa-icon--pin">Calle de Alfonso XII, 58, 28014 Madrid</p>
+<p class="afa-icon afa-icon--pin">Planta baja del colegio, junto al portón de la calle Luis Larrainza, Madrid</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"afa-icon afa-icon--mail"} -->
-<p class="afa-icon afa-icon--mail"><a href="mailto:info@afapadrepoveda.org">info@afapadrepoveda.org</a></p>
+<p class="afa-icon afa-icon--mail"><a href="mailto:ampapoveda.madrid@gmail.com">ampapoveda.madrid@gmail.com</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
