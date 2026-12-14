@@ -8,6 +8,7 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Corregido
+- Las casillas de los formularios ya no se encogen en móvil cuando su texto ocupa varias líneas.
 - El botón «Configura tu semana» solo aparece si hay una página publicada con la plantilla «Configurador de semana»; antes daba un 404.
 - El mensaje de error de una casilla de los formularios ocupa su propia línea; en móvil partía la etiqueta en dos columnas.
 - El pie enlaza a «Configurar cookies» cuando el plugin tiene activo el aviso de cookies (contrato 1.13.0, §17).
