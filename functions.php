@@ -457,6 +457,7 @@ add_filter( 'pre_render_block', 'afa_poveda_query_sin_plugin', 10, 2 );
  * - `archive`: archivo del tipo de contenido.
  * - `posts_page`: página de entradas (Ajustes → Lectura).
  * - `privacy`: página de privacidad (Ajustes → Privacidad), si está publicada.
+ * - `si_falta`: mientras no haya contenido publicado, otra ruta canónica («/servicios/») o la ruta de una página.
  *
  * @return array<string,array> Ruta canónica => destino.
  */
@@ -471,8 +472,12 @@ function afa_poveda_internal_link_targets() {
 		'/servicios/comedor/' => array(
 			'post_type' => 'afa_servicio',
 			'slugs'     => array( 'comedor', 'comedor-escolar' ),
+			'si_falta'  => '/servicios/',
 		),
-		'/extraescolares/'    => array( 'archive' => 'afa_extraescolar' ),
+		'/extraescolares/'    => array(
+			'archive'  => 'afa_extraescolar',
+			'si_falta' => 'actividades-extraescolares-2',
+		),
 		'/noticias/'          => array( 'posts_page' => true ),
 		'/privacidad/'        => array( 'privacy' => true ),
 	);
@@ -533,12 +538,25 @@ function afa_poveda_resolve_internal_link( $path ) {
 			}
 		}
 	} elseif ( ! empty( $target['archive'] ) && post_type_exists( $target['archive'] ) ) {
-		$url = (string) get_post_type_archive_link( $target['archive'] );
+		$hay = (int) wp_count_posts( $target['archive'] )->publish;
+		$url = $hay || empty( $target['si_falta'] ) ? (string) get_post_type_archive_link( $target['archive'] ) : '';
 	} elseif ( ! empty( $target['posts_page'] ) ) {
 		$posts_page = (int) get_option( 'page_for_posts' );
 		$url        = $posts_page ? get_permalink( $posts_page ) : '';
 	} elseif ( ! empty( $target['privacy'] ) ) {
 		$url = get_privacy_policy_url();
+	}
+
+	if ( ! $url && ! empty( $target['si_falta'] ) ) {
+		if ( isset( $targets[ $target['si_falta'] ] ) ) {
+			$url = afa_poveda_resolve_internal_link( $target['si_falta'] );
+		} else {
+			$page = get_page_by_path( $target['si_falta'] );
+			$url  = $page && 'publish' === $page->post_status ? get_permalink( $page ) : '';
+		}
+		if ( ! $url && ! empty( $target['archive'] ) ) {
+			$url = (string) get_post_type_archive_link( $target['archive'] );
+		}
 	}
 
 	$cache[ $path ] = $url ? (string) $url : '';
