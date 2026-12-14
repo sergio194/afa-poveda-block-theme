@@ -30,6 +30,12 @@ Después, a mano:
 
 ---
 
+## 019 · Color por categoría — [spec](../specs/019-colores-categoria/spec.md)
+
+- [ ] Necesita el plugin 0.14.0. Pon colores a varias categorías y mira las etiquetas en `/noticias/`, `/servicios-del-ampa/`, `/extraescolares/`, la portada y una noticia: el texto se lee bien.
+
+---
+
 ## 023 · Detalles de diseño — [spec](../specs/023-detalles-diseno/spec.md)
 
 - [ ] En un portátil pequeño (1024–1200 px): el menú y «Hazte socio» caben en una línea y las flechas abren los submenús con clic y con teclado.

@@ -25,6 +25,7 @@ Reparto (constitución III): el tema pone **presentación**; la lógica vive en 
 | 014 | Enlaces internos y destinos (auditoría #1, #5, #16, #20): destino por plantilla asignada, enlaces `#` ocultos, comprobador `docs/comprobar-enlaces.sh` | — · [spec](specs/014-enlaces-internos/spec.md) |
 | 015 | Tarjetas robustas ante imagen rota y textos largos (auditoría #10, #11) | `1:259`, `1:1395`, `19:2503` · [spec](specs/015-tarjetas-robustas/spec.md) |
 | 016 | Menú móvil (auditoría #19): cajón izquierdo como parte «Menú móvil», «Hazte socio» arriba, submenús en acordeón | `1:1592` · [spec](specs/016-menu-movil/spec.md) |
+| 019 | Color por categoría en las etiquetas de noticias, servicios y extraescolares (con el plugin 0.14.0) | `20:2742`, `26:3374`, `1:673` · [spec](specs/019-colores-categoria/spec.md) |
 | 021 | Arreglos de la auditoría de diseño del 13/12/2026: iconos, carteles enteros, etiquetas, fichas de Servicios y botones | `1:259`, `26:3374` · [spec](specs/021-arreglos-auditoria-diseno/spec.md) |
 | 022 | Calendario escolar legible en móvil y tableta, y nombres de evento completos en escritorio | `18:644`, `18:1889` · [spec](specs/022-calendario-movil/spec.md) |
 | 023 | Detalles de la auditoría de diseño: flechas de submenú, cabecera a 1024–1199 px, radios, anchos, Hazte socio, organigrama en móvil y colores del editor | — · [spec](specs/023-detalles-diseno/spec.md) |
@@ -42,7 +43,6 @@ Lo que el Figma pide y el tema aún no tiene. Las que dependen del plugin espera
 |---|---|---|---|
 | 017 | **Newsletter real en el lateral.** El pattern `newsletter` (lateral de noticias) sigue siendo una tarjeta con botón a `/newsletter/` (desviación R8 de la 001). Insertar el bloque de newsletter del plugin (nombre + email + consentimiento) con los estilos de la 011 y dejar el botón solo si el plugin está inactivo | `Aside - Sidebar` 1:70 | plugin-010 ✅ |
 | 018 | **Detalle de evento.** Hero con foto destacada, etiqueta «Evento especial», H1 y entradilla sobre la imagen; columna lateral con la tarjeta «Detalles clave» (bloque `evento-detalles`) y el enlace al mapa como tarjeta; pattern editable «¡Te necesitamos!» (voluntarios). «Compartir evento» sigue fuera (decisión de la 008). Cierra la 008 | `19:2095`, `19:2253` | plugin-019 |
-| 019 | **Píldoras de color por categoría.** Noticias, servicios y extraescolares pintan todas las píldoras con un solo color (desviaciones 004 R6, 009, 012). Consumir la variable de color por término que exponga el plugin, con contraste AA calculado | `20:2742`, `26:3374`, `1:673` | plugin-020 |
 | 020 | **Filtro del calendario.** Píldoras «Festivos / Eventos AFA / Reuniones» sobre el calendario (escritorio y móvil), con estado activo y foco visible | `18:644`, `18:1889` | plugin-021 |
 
 Descartado tras revisar: iconos por enlace del menú móvil (016), barra de resumen fija del configurador (013), scroll infinito de la portada (002 R2): decisiones ya anotadas en sus specs.
@@ -98,6 +98,6 @@ Hecho en la rama `backlog-auto-2026-10-27`: 012 → 009 → 011 → 010 → 008 
 
 Hecho en la rama `backlog-auto-2026-10-28`: 014 → 015 → 016 (auditoría 28/10/2026).
 
-Pendientes del Figma: 017 (no depende de nada) → 018 tras plugin-019 → 019 tras plugin-020 → 020 tras plugin-021.
+Pendientes del Figma: 017 (no depende de nada) → 018 tras plugin-019 → 020 tras plugin-021.
 
 Siguiente: tareas urgentes de contenido (páginas legales; la página Hazte socio ya existe y los botones llegan a ella) y la petición de consentimiento de cookies al plugin.

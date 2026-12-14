@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.17
+Version: 0.2.18
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -4189,4 +4189,36 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 	.afa-organigrama__card--vocal p.has-small-font-size {
 		display: none;
 	}
+}
+
+/*
+ * Color por categoría (019): el plugin marca cada categoría con su color (contrato §16,
+ * has-afa-core-color y --afa-core-categoria-color). Aquí se pone el texto que contrasta
+ * (≥ 4,5:1 calculado); sin color, cada etiqueta conserva su estilo. theme.json no expresa clases.
+ */
+.has-afa-core-color {
+	--afa-categoria-texto: var(--wp--preset--color--contrast);
+}
+.afa-core-color--primary-soft {
+	--afa-categoria-texto: var(--wp--preset--color--primary);
+}
+.afa-core-color--soft-green {
+	--afa-categoria-texto: var(--wp--preset--color--green);
+}
+.afa-core-color--primary,
+.afa-core-color--accent,
+.afa-core-color--green,
+.afa-core-color--contrast,
+.afa-core-color--contrast-muted {
+	--afa-categoria-texto: var(--wp--preset--color--base);
+}
+.afa-news-card__cat a.has-afa-core-color,
+.afa-news-single__cat a.has-afa-core-color,
+.afa-home-avisos .afa-home-aviso-card__chip a.has-afa-core-color,
+.afa-home-avisos__side .wp-block-post:last-child:not(:first-child) .afa-home-aviso-card--side .afa-home-aviso-card__chip a.has-afa-core-color,
+.afa-servicio-card__tag--cpt .afa-core-servicio-etiqueta__categoria.has-afa-core-color,
+.afa-core-servicio-etiqueta__categoria.has-afa-core-color,
+.afa-core-extraescolar-etiqueta__categoria.has-afa-core-color {
+	background: var(--afa-core-categoria-color);
+	color: var(--afa-categoria-texto);
 }

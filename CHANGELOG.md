@@ -8,6 +8,7 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Corregido
+- Color por categoría (019): las etiquetas de noticias, servicios y extraescolares usan el color que se elija en cada categoría (plugin 0.14.0, contrato §16), con texto que contrasta. Nuevo color «Amarillo suave» en la paleta.
 - Detalles de la auditoría de diseño (023): flechas de submenú de 24 × 44 px; cabecera en una línea entre 1024 y 1199 px; mismo radio en todos los botones y mismo ancho en todas las páginas; más aire entre las secciones de Hazte socio; organigrama compacto en móvil; el editor solo ofrece los colores de la web.
 - Calendario escolar (022): por debajo de 1024 px los eventos de cada semana se leen enteros en una lista bajo sus días; los días de la semana ya no se parten; en escritorio los nombres de los eventos ocupan las líneas necesarias en vez de cortarse.
 - El pattern «Hazte Socio — Cómo pertenecer» incluye el formulario de alta del plugin; sin el plugin, un enlace a Contacto (021).
