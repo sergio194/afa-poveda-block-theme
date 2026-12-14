@@ -310,6 +310,69 @@ function afa_poveda_news_cats_more_label( $block_content, $block ) {
 add_filter( 'render_block', 'afa_poveda_news_cats_more_label', 10, 2 );
 
 /**
+ * Primera imagen del texto de una noticia que sirve como foto de ficha.
+ *
+ * Solo cuentan las imágenes de la biblioteca de 200 px de ancho o más: se descartan
+ * iconos, emoticonos e imágenes de otros sitios.
+ *
+ * @param WP_Post $post Entrada.
+ * @return int ID del adjunto, o 0.
+ */
+function afa_poveda_first_content_image( $post ) {
+	static $cache = array();
+	if ( isset( $cache[ $post->ID ] ) ) {
+		return $cache[ $post->ID ];
+	}
+	$cache[ $post->ID ] = 0;
+
+	if ( ! preg_match_all( '/<img\b[^>]*>/i', $post->post_content, $images ) ) {
+		return 0;
+	}
+	foreach ( array_slice( $images[0], 0, 5 ) as $img ) {
+		$id = preg_match( '/\bwp-image-(\d+)/', $img, $m ) ? (int) $m[1] : 0;
+		if ( ( ! $id || ! wp_attachment_is_image( $id ) ) && preg_match( '/\bsrc=["\']([^"\']+)/i', $img, $m ) ) {
+			$src = preg_replace( '/[?#].*$/', '', html_entity_decode( $m[1] ) );
+			$id  = attachment_url_to_postid( preg_replace( '/-\d+x\d+(?=\.[a-z]+$)/i', '', $src ) );
+			if ( ! $id ) {
+				$id = attachment_url_to_postid( $src );
+			}
+		}
+		if ( ! $id || ! wp_attachment_is_image( $id ) ) {
+			continue;
+		}
+		$data = wp_get_attachment_metadata( $id );
+		if ( ! empty( $data['width'] ) && $data['width'] >= 200 ) {
+			$cache[ $post->ID ] = $id;
+			break;
+		}
+	}
+	return $cache[ $post->ID ];
+}
+
+/**
+ * Noticias sin imagen destacada: en los listados se usa la primera imagen del texto.
+ *
+ * No se guarda nada. En la propia noticia no se aplica, para no repetir la imagen,
+ * ni en el escritorio o la API, para que el editor siga mostrando que falta.
+ *
+ * @param int|false        $thumbnail_id ID de la imagen destacada.
+ * @param int|WP_Post|null $post         Entrada.
+ * @return int|false
+ */
+function afa_poveda_fallback_thumbnail( $thumbnail_id, $post ) {
+	if ( $thumbnail_id || is_admin() || is_feed() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
+		return $thumbnail_id;
+	}
+	$post = get_post( $post );
+	if ( ! $post || 'post' !== $post->post_type || post_password_required( $post ) || is_single( $post->ID ) ) {
+		return $thumbnail_id;
+	}
+	$id = afa_poveda_first_content_image( $post );
+	return $id ? $id : $thumbnail_id;
+}
+add_filter( 'post_thumbnail_id', 'afa_poveda_fallback_thumbnail', 10, 2 );
+
+/**
  * Fondo difuminado tras la foto de ficha (misma imagen, sin JS).
  *
  * @param string $block_content HTML del bloque.

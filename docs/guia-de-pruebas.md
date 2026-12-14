@@ -30,6 +30,13 @@ Después, a mano:
 
 ---
 
+## Noticias sin imagen destacada (0.2.21)
+
+- [ ] En `/category/planes-en-el-barrio/` y otras categorías con noticias de 2015, las fichas muestran la primera imagen de la noticia.
+- [ ] Al abrir una de ellas, la imagen no sale repetida arriba. En el editor sigue apareciendo sin imagen destacada.
+
+---
+
 ## 019 · Color por categoría — [spec](../specs/019-colores-categoria/spec.md)
 
 - [ ] Necesita el plugin 0.14.0. Pon colores a varias categorías y mira las etiquetas en `/noticias/`, `/servicios-del-ampa/`, `/extraescolares/`, la portada y una noticia: el texto se lee bien.

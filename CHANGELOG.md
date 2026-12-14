@@ -8,6 +8,7 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Corregido
+- Las noticias sin imagen destacada muestran en los listados la primera imagen de su texto (de la biblioteca y de 200 px o más). No se guarda nada y la propia noticia no cambia.
 - Mientras no haya fichas publicadas, los accesos a Comedor y Extraescolares llevan a Servicios y a la página de actividades, en vez de a un 404 o a un listado vacío.
 - Datos de contacto: el correo, la oficina y el horario eran de ejemplo (el dominio del correo no existe). Ahora son los que la AFA publica en su web; falta que la junta confirme la dirección postal.
 - Color por categoría (019): las etiquetas de noticias, servicios y extraescolares usan el color que se elija en cada categoría (plugin 0.14.0, contrato §16), con texto que contrasta. Nuevo color «Amarillo suave» en la paleta.
