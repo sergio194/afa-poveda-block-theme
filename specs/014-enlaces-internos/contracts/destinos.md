@@ -7,7 +7,7 @@
 | `/calendario/` | Página con plantilla «Calendario escolar» | Ruta tal cual |
 | `/afa/` | Página con plantilla «AFA / Sobre nosotros» | Ruta tal cual |
 | `/servicios/` | Página con plantilla «Servicios — Listado» | Ruta tal cual |
-| `/configurador/` | Página con plantilla «Configurador de semana» | Ruta tal cual |
+| `/configurador/` | Página con plantilla «Configurador de semana» | El botón no se pinta |
 | `/servicios/comedor/` | Servicio (`afa_servicio`) `comedor` o `comedor-escolar` | Ruta tal cual |
 | `/extraescolares/` | Archivo de `afa_extraescolar` | Ruta tal cual |
 | `/noticias/` | Página de entradas | Ruta tal cual |

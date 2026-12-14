@@ -646,6 +646,11 @@ function afa_poveda_internal_links( $block_content, $block ) {
 		return $block_content;
 	}
 
+	// Sin página del configurador publicada, su botón no se pinta: llevaría a un 404.
+	if ( 'core/button' === $block['blockName'] && preg_match( '#\bhref="[^"]*/configurador/?["?\#]#i', $block_content ) && ! afa_poveda_resolve_internal_link( '/configurador/' ) ) {
+		return '';
+	}
+
 	$targets   = afa_poveda_internal_link_targets();
 	$home_host = wp_parse_url( home_url(), PHP_URL_HOST );
 
