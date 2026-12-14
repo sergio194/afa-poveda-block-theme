@@ -8,6 +8,7 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Corregido
+- El mensaje de error de una casilla de los formularios ocupa su propia línea; en móvil partía la etiqueta en dos columnas.
 - El pie enlaza a «Configurar cookies» cuando el plugin tiene activo el aviso de cookies (contrato 1.13.0, §17).
 - Las noticias sin imagen destacada muestran en los listados la primera imagen de su texto (de la biblioteca y de 200 px o más). No se guarda nada y la propia noticia no cambia.
 - Mientras no haya fichas publicadas, los accesos a Comedor y Extraescolares llevan a Servicios y a la página de actividades, en vez de a un 404 o a un listado vacío.

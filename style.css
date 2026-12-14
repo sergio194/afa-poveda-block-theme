@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.22
+Version: 0.2.23
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -2400,6 +2400,17 @@ textarea.afa-core-form__control {
 }
 .afa-core-form__campo--casilla .afa-core-form__etiqueta {
 	font-weight: 400;
+}
+/* El error, en su propia línea: al lado dejaba la etiqueta en una columna estrecha. */
+.afa-core-form__campo--casilla {
+	flex-wrap: wrap;
+}
+.afa-core-form__campo--casilla .afa-core-form__etiqueta {
+	flex: 1 1 0;
+	min-width: 0;
+}
+.afa-core-form__campo--casilla .afa-core-form__error {
+	flex: 0 0 100%;
 }
 .afa-core-form__campo--casilla a {
 	color: var(--wp--preset--color--primary);
