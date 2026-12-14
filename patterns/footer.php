@@ -47,7 +47,12 @@
 
 <!-- wp:list-item -->
 <li><a href="/cookies/"><?php esc_html_e( 'Cookies', 'afa-poveda' ); ?></a></li>
-<!-- /wp:list-item --></ul>
+<!-- /wp:list-item --><?php if ( apply_filters( 'afa_padre_poveda_core_consentimiento_activo', false ) ) : // Contrato del plugin §17. ?>
+
+
+<!-- wp:list-item -->
+<li><a href="#ajustes-cookies"><?php esc_html_e( 'Configurar cookies', 'afa-poveda' ); ?></a></li>
+<!-- /wp:list-item --><?php endif; ?></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
