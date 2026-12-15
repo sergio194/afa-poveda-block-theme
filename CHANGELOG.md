@@ -8,6 +8,7 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Añadido
+- Agenda del configurador por días (026): cabecera de cada día, botón a la derecha de cada fila y día que se ve marcado en la semana. Contrato 1.18.0.
 - Agenda del configurador en móvil (026): curso primero, un botón por día en cada actividad, semana y cuota siempre arriba, aviso con «Deshacer» y resumen en hoja inferior. Contrato 1.17.0.
 - Ilustración en la cabecera de la portada (024), dibujada para el tema y con un degradado que mantiene el contraste del texto. En móvil va en una franja al pie.
 

@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.28
+Version: 0.2.29
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -3836,10 +3836,6 @@ textarea.afa-core-form__control {
 	font-weight: 700;
 	cursor: pointer;
 }
-.afa-core-configurador__agenda-dia[aria-pressed="true"] {
-	background-color: var(--wp--preset--color--base);
-	color: var(--wp--preset--color--primary);
-}
 .afa-core-configurador__agenda-hueco {
 	grid-row: 2;
 	display: flex;
@@ -3925,15 +3921,31 @@ textarea.afa-core-form__control {
 	gap: var(--wp--preset--spacing--30);
 	margin: var(--wp--preset--spacing--50) 0 var(--wp--preset--spacing--10);
 }
-.afa-core-configurador__agenda-titulo button {
-	padding: var(--wp--preset--spacing--20) 0;
-	border: 0;
-	background: none;
+.afa-core-configurador__agenda-grupo-dia {
+	margin: var(--wp--preset--spacing--40) 0 0;
+	padding: var(--wp--preset--spacing--20) var(--wp--preset--spacing--30);
+	border-radius: 8px;
+	background-color: var(--wp--preset--color--primary-soft);
 	color: var(--wp--preset--color--primary);
-	font: inherit;
-	font-weight: 600;
-	text-decoration: underline;
-	cursor: pointer;
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: var(--wp--preset--font-size--medium);
+	font-weight: 800;
+	scroll-margin-top: 12rem;
+}
+.afa-core-configurador__agenda-grupo-dia:focus {
+	outline: none;
+}
+.afa-core-configurador__agenda-grupo-dia:focus-visible {
+	outline: 3px solid var(--wp--preset--color--primary);
+}
+.afa-core-configurador__agenda-dia[aria-current="true"] {
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--primary);
+}
+.afa-core-configurador__agenda-tambien {
+	margin: 0;
+	font-size: var(--wp--preset--font-size--x-small);
+	color: var(--wp--preset--color--contrast-muted);
 }
 .afa-core-configurador__agenda-lista {
 	margin: 0;
@@ -3942,14 +3954,15 @@ textarea.afa-core-form__control {
 }
 .afa-core-configurador__agenda-act {
 	display: grid;
-	grid-template-columns: 3.5rem minmax(0, 1fr);
+	grid-template-columns: 3.5rem minmax(0, 1fr) auto;
+	align-items: start;
 	gap: var(--wp--preset--spacing--10) var(--wp--preset--spacing--30);
 	padding: var(--wp--preset--spacing--40) 0;
 	border-bottom: 1px solid var(--wp--preset--color--outline);
 }
 .afa-core-configurador__agenda-act > img,
 .afa-core-configurador__agenda-inicial {
-	grid-row: span 3;
+	grid-row: span 4;
 	width: 3.5rem;
 	height: 3.5rem;
 	border-radius: 10px;
@@ -3970,12 +3983,12 @@ textarea.afa-core-form__control {
 	background-color: var(--wp--preset--color--soft-green);
 	color: var(--wp--preset--color--green);
 }
-.afa-core-configurador__agenda-act h3 {
+.afa-core-configurador__agenda-act h4 {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--heading);
 	font-size: var(--wp--preset--font-size--medium);
 }
-.afa-core-configurador__agenda-act h3 span {
+.afa-core-configurador__agenda-act h4 span {
 	font-weight: 500;
 	color: var(--wp--preset--color--contrast-muted);
 }
@@ -3989,19 +4002,22 @@ textarea.afa-core-form__control {
 	font-weight: 700;
 	color: var(--wp--preset--color--primary);
 }
+.afa-core-configurador__agenda-act > :not(img):not(.afa-core-configurador__agenda-inicial):not(.afa-core-configurador__agenda-dias):not(.afa-core-configurador__agenda-nota) {
+	grid-column: 2;
+}
+/* El botón del día va a la derecha de la fila, centrado en alto. */
 .afa-core-configurador__agenda-dias {
-	grid-column: 1 / -1;
+	grid-column: 3;
+	grid-row: 1 / span 4;
+	align-self: center;
 	display: flex;
-	flex-wrap: wrap;
-	gap: var(--wp--preset--spacing--20);
-	margin-top: var(--wp--preset--spacing--20);
 }
 .afa-core-configurador__agenda-chip {
 	display: inline-flex;
 	flex-direction: column;
 	align-items: center;
 	justify-content: center;
-	min-width: 3.5rem;
+	min-width: 5.5rem;
 	min-height: 2.75rem;
 	padding: 0 var(--wp--preset--spacing--30);
 	border: 1.5px solid var(--wp--preset--color--primary);
@@ -4031,7 +4047,7 @@ textarea.afa-core-form__control {
 	color: var(--wp--preset--color--contrast-muted);
 }
 .afa-core-configurador__agenda-chip-ocupa {
-	max-width: 8rem;
+	max-width: 6rem;
 	overflow: hidden;
 	font-size: 11px;
 	font-weight: 600;

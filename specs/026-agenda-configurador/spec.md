@@ -25,3 +25,11 @@ Estilos de la agenda que crea el plugin (spec 028, contrato 1.17.0). Prototipo a
 ## Resultado
 
 Revisado en Local a 390, 820, 900 y 1280 px: agenda hasta 899 px, panel desde 900 px, sin desbordes.
+
+## Cambio del 2026-12-15 (0.2.29, contrato 1.18.0): por días
+
+- Cabecera de cada día (`__agenda-grupo-dia`) en `primary-soft` con texto `primary`.
+- Botón de la fila a la derecha, centrado en alto, de al menos 5,5rem × 2,75rem.
+- Día que se está viendo (`aria-current`) en blanco con texto `primary`, como antes el filtro.
+
+Revisado en Local a 390 px: secciones por día, ir a un día desde la semana, sin desbordes.
