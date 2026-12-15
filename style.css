@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.30
+Version: 0.2.31
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -1200,6 +1200,15 @@ body.category .afa-news-toolbar:not(:has(.afa-news-pill.is-active)) .afa-news-ca
 	display: none;
 }
 
+/*
+ * Enlaces del contenido: una URL pegada tal cual (p. ej. un grupo de WhatsApp) no tiene dónde partirse,
+ * ensancha la columna y en móvil corta el título y la imagen por la derecha. «anywhere» la parte donde
+ * haga falta y, a diferencia de break-word, también reduce el ancho mínimo de la columna. theme.json
+ * no tiene overflow-wrap.
+ */
+.wp-block-post-content a {
+	overflow-wrap: anywhere;
+}
 .afa-news-single__article .wp-block-post-content .wp-block-quote {
 	background: var(--wp--preset--color--primary-soft);
 	border: 0;
