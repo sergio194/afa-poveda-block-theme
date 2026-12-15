@@ -15,6 +15,8 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 
 ### Corregido
 
+- Fichas de extraescolares en móvil: el bloque de arriba se salía 9 px por la derecha (relleno automático de los bloques con fondo) y la foto tapaba la etiqueta y el título. Sin relleno exterior y foto en una franja de 12rem.
+
 - Noticias en móvil: una URL larga en el texto (un enlace de WhatsApp) ensanchaba la columna y cortaba el título y la imagen por la derecha. Los enlaces del contenido se parten donde haga falta.
 - Configurador en móvil (025): la lista de actividades ya no tiene scroll propio y los avisos salen fijos abajo, con aspecto de aviso o de error. Botón «Quitar» distinto del de «Añadir». Contrato 1.16.0.
 - El botón «Descubre más» de la cabecera de la portada ya no aparece en escritorio.

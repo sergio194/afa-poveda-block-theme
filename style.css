@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.31
+Version: 0.2.32
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -2198,6 +2198,22 @@ body.page .afa-header .wp-block-navigation-item.current-menu-item a[href*="/serv
 	}
 	.afa-extra-hero__media {
 		min-height: 12rem;
+	}
+	/*
+	 * Ficha en móvil: el relleno automático de los bloques con fondo (2.375em a los lados) y el de la
+	 * columna de texto sumaban más que el ancho y todo se salía por la derecha; y la columna de la foto,
+	 * con su alto fijo, dejaba la foto encima del título. Sin relleno exterior, columnas a su alto natural
+	 * y la foto en una franja de 12rem.
+	 */
+	.afa-extra-hero.has-background {
+		padding: 0;
+	}
+	.afa-extra-hero > .wp-block-column {
+		box-sizing: border-box;
+		flex-basis: auto !important;
+	}
+	.afa-extra-hero__media .wp-block-post-featured-image img {
+		height: 12rem;
 	}
 	.afa-extra-layout,
 	.afa-extra-info {
