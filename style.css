@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.29
+Version: 0.2.30
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -3780,22 +3780,42 @@ textarea.afa-core-form__control {
 }
 .afa-core-configurador__agenda-cabecera {
 	display: flex;
-	align-items: baseline;
+	align-items: center;
 	justify-content: space-between;
 	gap: var(--wp--preset--spacing--30);
 	margin-bottom: var(--wp--preset--spacing--20);
 }
+/* Curso elegido y botón visible para cambiarlo (antes solo era el nombre subrayado y no se veía que se podía tocar). */
 .afa-core-configurador__agenda-curso {
-	padding: var(--wp--preset--spacing--10) 0;
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--wp--preset--spacing--10) var(--wp--preset--spacing--20);
+	min-height: 2.75rem;
+	padding: 0;
 	border: 0;
 	background: none;
 	color: var(--wp--preset--color--base);
 	font: inherit;
-	font-size: var(--wp--preset--font-size--small);
-	font-weight: 600;
-	text-decoration: underline;
-	text-underline-offset: 3px;
+	text-align: start;
 	cursor: pointer;
+}
+.afa-core-configurador__agenda-curso-nombre {
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: var(--wp--preset--font-size--medium);
+	font-weight: 800;
+}
+.afa-core-configurador__agenda-cambiar {
+	padding: 0.25rem 0.75rem;
+	border: 1.5px solid var(--wp--preset--color--base);
+	border-radius: 9999px;
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 700;
+	white-space: nowrap;
+}
+.afa-core-configurador__agenda-curso:hover .afa-core-configurador__agenda-cambiar {
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--primary);
 }
 .afa-core-configurador__agenda-total {
 	font-family: var(--wp--preset--font-family--heading);

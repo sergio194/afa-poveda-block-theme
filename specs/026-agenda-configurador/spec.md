@@ -33,3 +33,9 @@ Revisado en Local a 390, 820, 900 y 1280 px: agenda hasta 899 px, panel desde 90
 - Día que se está viendo (`aria-current`) en blanco con texto `primary`, como antes el filtro.
 
 Revisado en Local a 390 px: secciones por día, ir a un día desde la semana, sin desbordes.
+
+## Cambio del 2026-12-15 (0.2.30, contrato 1.19.0): cambiar curso visible
+
+- Nombre del curso en Plus Jakarta 800 y «Cambiar curso» como píldora blanca con borde, que se rellena al pasar el ratón. Toda la zona mide 44 px de alto.
+
+Revisado en Local a 390 px con «5 años» y «6º de Primaria»: cabecera en una línea, sin desbordes.
