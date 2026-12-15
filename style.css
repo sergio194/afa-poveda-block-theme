@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.27
+Version: 0.2.28
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -3703,6 +3703,481 @@ textarea.afa-core-form__control {
 	.afa-core-configurador.is-visual[data-dia-activo="J"] thead th:not(:nth-child(5)),
 	.afa-core-configurador.is-visual[data-dia-activo="V"] thead th:not(:nth-child(6)) {
 		display: none;
+	}
+}
+
+/*
+ * Configurador: agenda para una columna (spec 026 del tema, plugin 028, contrato §15 v1.17.0).
+ * Por debajo de 900 px, si el JS ha creado la agenda (form.has-agenda), se elige por actividad y día
+ * con la semana fija arriba; el panel, la tabla y el resumen quedan en el marcado (se envían) pero no
+ * se ven. Desde 900 px se ve el panel con la tabla de siempre. theme.json no expresa estados,
+ * rejillas con posiciones por columna ni elementos fijos: por eso va aquí.
+ */
+.afa-core-configurador__agenda {
+	display: none;
+}
+@media (max-width: 899px) {
+	.afa-core-configurador.has-agenda > :not(.afa-core-configurador__agenda) {
+		display: none !important;
+	}
+	.afa-core-configurador.has-agenda .afa-core-configurador__agenda {
+		display: block;
+	}
+}
+.afa-core-configurador__agenda-cursos h2,
+.afa-core-configurador__agenda-titulo h2 {
+	margin: 0;
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: var(--wp--preset--font-size--large);
+}
+.afa-core-configurador__agenda-cursos h2 {
+	margin-bottom: var(--wp--preset--spacing--40);
+}
+.afa-core-configurador__agenda-etapa {
+	margin-bottom: var(--wp--preset--spacing--40);
+}
+.afa-core-configurador__agenda-etapa p {
+	margin: 0 0 var(--wp--preset--spacing--20);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	color: var(--wp--preset--color--contrast-muted);
+}
+.afa-core-configurador__agenda-etapa div {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: var(--wp--preset--spacing--20);
+}
+.afa-core-configurador__agenda-etapa button {
+	min-height: 3.25rem;
+	border: 1px solid var(--wp--preset--color--outline);
+	border-radius: 12px;
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+}
+.afa-core-configurador__agenda-etapa button[aria-current="true"] {
+	border: 2px solid var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--primary);
+}
+
+/* La semana: franja azul que se llena al elegir; el JS la fija arriba (is-fija) al bajar por la lista. */
+.afa-core-configurador__agenda-semana {
+	position: relative;
+	z-index: 10;
+	margin-inline: calc(-1 * var(--wp--style--root--padding-left, 1rem)) calc(-1 * var(--wp--style--root--padding-right, 1rem));
+	padding: var(--wp--preset--spacing--30) var(--wp--style--root--padding-right, 1rem);
+	background-color: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+	box-shadow: 0 6px 18px rgba(0, 41, 92, 0.25);
+}
+.afa-core-configurador__agenda-semana.is-fija {
+	position: fixed;
+	right: 0;
+	left: 0;
+	margin: 0;
+}
+.afa-core-configurador__agenda-cabecera {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--wp--preset--spacing--30);
+	margin-bottom: var(--wp--preset--spacing--20);
+}
+.afa-core-configurador__agenda-curso {
+	padding: var(--wp--preset--spacing--10) 0;
+	border: 0;
+	background: none;
+	color: var(--wp--preset--color--base);
+	font: inherit;
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	cursor: pointer;
+}
+.afa-core-configurador__agenda-total {
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: var(--wp--preset--font-size--x-large);
+	font-weight: 800;
+	line-height: 1;
+	white-space: nowrap;
+}
+.afa-core-configurador__agenda-total small {
+	font-family: var(--wp--preset--font-family--body);
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 600;
+}
+.afa-core-configurador__agenda-rejilla {
+	display: grid;
+	grid-template-columns: 2.6rem repeat(5, minmax(0, 1fr));
+	grid-template-rows: auto 2.75rem 1.75rem;
+	gap: 3px;
+}
+.afa-core-configurador__agenda-hora {
+	grid-column: 1;
+	grid-row: 2;
+	align-self: center;
+	font-size: 11px;
+}
+.afa-core-configurador__agenda-hora.is-b {
+	grid-row: 3;
+}
+.afa-core-configurador__agenda-dia {
+	grid-row: 1;
+	padding: 2px 0 4px;
+	border: 0;
+	border-radius: 6px 6px 0 0;
+	background: transparent;
+	color: var(--wp--preset--color--base);
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 700;
+	cursor: pointer;
+}
+.afa-core-configurador__agenda-dia[aria-pressed="true"] {
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--primary);
+}
+.afa-core-configurador__agenda-hueco {
+	grid-row: 2;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 2px 3px;
+	overflow: hidden;
+	border: 1px dashed rgba(255, 255, 255, 0.45);
+	border-radius: 6px;
+	background-color: rgba(255, 255, 255, 0.14);
+	color: var(--wp--preset--color--primary);
+	font-size: 11px;
+	font-weight: 700;
+	line-height: 1.1;
+	text-align: center;
+	hyphens: auto;
+	overflow-wrap: anywhere;
+}
+.afa-core-configurador__agenda-hueco.is-b {
+	grid-row: 3;
+}
+.afa-core-configurador__agenda-hueco.is-90 {
+	grid-row: 2 / span 2;
+}
+.afa-core-configurador__agenda-hueco.is-cerrado {
+	border-color: rgba(255, 255, 255, 0.2);
+	background: transparent;
+}
+.afa-core-configurador__agenda-hueco.is-lleno {
+	border: 0;
+	background-color: var(--wp--preset--color--base);
+}
+.afa-core-configurador__agenda-hueco.is-lleno[data-categoria="deportes"],
+.afa-core-configurador__agenda-hueco.is-lleno[data-categoria="bienestar"] {
+	background-color: var(--wp--preset--color--soft-green);
+	color: var(--wp--preset--color--green);
+}
+.afa-core-configurador__agenda-hueco.is-activo {
+	box-shadow: 0 0 0 2px var(--wp--preset--color--base);
+}
+.afa-core-configurador__agenda-hueco.is-nuevo {
+	animation: afa-agenda-llega 0.35s ease-out;
+}
+@keyframes afa-agenda-llega {
+	from { transform: scale(0.7); opacity: 0.2; }
+	to { transform: none; opacity: 1; }
+}
+.afa-core-configurador__agenda-pie {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--wp--preset--spacing--20);
+	margin-top: var(--wp--preset--spacing--20);
+	font-size: var(--wp--preset--font-size--x-small);
+}
+.afa-core-configurador__agenda-ver {
+	min-height: 2.75rem;
+	padding: 0 var(--wp--preset--spacing--40);
+	border: 0;
+	border-radius: 9999px;
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--primary);
+	font: inherit;
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 700;
+	cursor: pointer;
+}
+.afa-core-configurador__agenda-ver:disabled {
+	opacity: 0.6;
+	cursor: default;
+}
+.afa-core-configurador__agenda button:focus-visible,
+.afa-core-configurador__agenda a:focus-visible {
+	outline: 3px solid var(--wp--preset--color--soft-yellow);
+	outline-offset: 2px;
+}
+
+/* Lista: filas separadas por una línea, con un botón por día. */
+.afa-core-configurador__agenda-titulo {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--wp--preset--spacing--30);
+	margin: var(--wp--preset--spacing--50) 0 var(--wp--preset--spacing--10);
+}
+.afa-core-configurador__agenda-titulo button {
+	padding: var(--wp--preset--spacing--20) 0;
+	border: 0;
+	background: none;
+	color: var(--wp--preset--color--primary);
+	font: inherit;
+	font-weight: 600;
+	text-decoration: underline;
+	cursor: pointer;
+}
+.afa-core-configurador__agenda-lista {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.afa-core-configurador__agenda-act {
+	display: grid;
+	grid-template-columns: 3.5rem minmax(0, 1fr);
+	gap: var(--wp--preset--spacing--10) var(--wp--preset--spacing--30);
+	padding: var(--wp--preset--spacing--40) 0;
+	border-bottom: 1px solid var(--wp--preset--color--outline);
+}
+.afa-core-configurador__agenda-act > img,
+.afa-core-configurador__agenda-inicial {
+	grid-row: span 3;
+	width: 3.5rem;
+	height: 3.5rem;
+	border-radius: 10px;
+	object-fit: cover;
+	background-color: var(--wp--preset--color--primary-soft);
+}
+.afa-core-configurador__agenda-inicial {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: var(--wp--preset--color--primary);
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: var(--wp--preset--font-size--large);
+	font-weight: 800;
+}
+.afa-core-configurador__agenda-act[data-categoria="deportes"] .afa-core-configurador__agenda-inicial,
+.afa-core-configurador__agenda-act[data-categoria="bienestar"] .afa-core-configurador__agenda-inicial {
+	background-color: var(--wp--preset--color--soft-green);
+	color: var(--wp--preset--color--green);
+}
+.afa-core-configurador__agenda-act h3 {
+	margin: 0;
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: var(--wp--preset--font-size--medium);
+}
+.afa-core-configurador__agenda-act h3 span {
+	font-weight: 500;
+	color: var(--wp--preset--color--contrast-muted);
+}
+.afa-core-configurador__agenda-horario,
+.afa-core-configurador__agenda-precio {
+	margin: 0;
+	font-size: var(--wp--preset--font-size--small);
+	color: var(--wp--preset--color--contrast-muted);
+}
+.afa-core-configurador__agenda-precio {
+	font-weight: 700;
+	color: var(--wp--preset--color--primary);
+}
+.afa-core-configurador__agenda-dias {
+	grid-column: 1 / -1;
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--wp--preset--spacing--20);
+	margin-top: var(--wp--preset--spacing--20);
+}
+.afa-core-configurador__agenda-chip {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	min-width: 3.5rem;
+	min-height: 2.75rem;
+	padding: 0 var(--wp--preset--spacing--30);
+	border: 1.5px solid var(--wp--preset--color--primary);
+	border-radius: 10px;
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--primary);
+	font: inherit;
+	font-weight: 700;
+	line-height: 1.1;
+	cursor: pointer;
+}
+.afa-core-configurador__agenda-chip[aria-pressed="true"] {
+	background-color: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+}
+.afa-core-configurador__agenda-chip[aria-pressed="true"] .afa-core-configurador__agenda-chip-dia::before {
+	content: "✓\00a0";
+}
+.afa-core-configurador__agenda-chip.is-choca {
+	border-style: dashed;
+	border-color: var(--wp--preset--color--contrast-muted);
+	color: var(--wp--preset--color--contrast);
+}
+.afa-core-configurador__agenda-chip.is-no {
+	border-color: var(--wp--preset--color--outline);
+	background-color: var(--wp--preset--color--surface-high);
+	color: var(--wp--preset--color--contrast-muted);
+}
+.afa-core-configurador__agenda-chip-ocupa {
+	max-width: 8rem;
+	overflow: hidden;
+	font-size: 11px;
+	font-weight: 600;
+	color: var(--wp--preset--color--contrast-muted);
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.afa-core-configurador__agenda-nota,
+.afa-core-configurador__agenda-vacio {
+	grid-column: 1 / -1;
+	margin: var(--wp--preset--spacing--10) 0 0;
+	font-size: var(--wp--preset--font-size--x-small);
+	color: var(--wp--preset--color--contrast-muted);
+}
+
+/* Aviso con «Deshacer», fijo abajo. Error: borde rojo (#b3261e, sin preset, como en el resto). */
+.afa-core-configurador__agenda-aviso {
+	position: fixed;
+	z-index: 50;
+	right: var(--wp--preset--spacing--30);
+	bottom: var(--wp--preset--spacing--30);
+	left: var(--wp--preset--spacing--30);
+	display: flex;
+	align-items: center;
+	gap: var(--wp--preset--spacing--30);
+	padding: var(--wp--preset--spacing--30) var(--wp--preset--spacing--40);
+	border-radius: 12px;
+	background-color: var(--wp--preset--color--contrast);
+	color: var(--wp--preset--color--base);
+	font-size: var(--wp--preset--font-size--small);
+	font-weight: 600;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+.afa-core-configurador__agenda-aviso[hidden] {
+	display: none;
+}
+.afa-core-configurador__agenda-aviso[data-tipo="error"] {
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
+	box-shadow: inset 0 0 0 2px #b3261e, 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+.afa-core-configurador__agenda-aviso p {
+	flex: 1;
+	margin: 0;
+}
+.afa-core-configurador__agenda-aviso button {
+	min-height: 2.75rem;
+	padding: 0 var(--wp--preset--spacing--20);
+	border: 0;
+	background: none;
+	color: var(--wp--preset--color--soft-yellow);
+	font: inherit;
+	font-weight: 800;
+	cursor: pointer;
+}
+
+/* Resumen en hoja inferior. */
+.afa-core-configurador__agenda-fondo {
+	position: fixed;
+	inset: 0;
+	z-index: 60;
+	background-color: rgba(24, 28, 32, 0.45);
+}
+.afa-core-configurador__agenda-hoja {
+	position: fixed;
+	right: 0;
+	bottom: 0;
+	left: 0;
+	z-index: 61;
+	max-height: 85vh;
+	overflow: auto;
+	padding: var(--wp--preset--spacing--50) var(--wp--preset--spacing--40);
+	border-radius: 18px 18px 0 0;
+	background-color: var(--wp--preset--color--base);
+	animation: afa-agenda-sube 0.25s ease-out;
+}
+@keyframes afa-agenda-sube {
+	from { transform: translateY(30%); opacity: 0; }
+}
+.afa-core-configurador__agenda-hoja h2 {
+	margin: 0 0 var(--wp--preset--spacing--30);
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: var(--wp--preset--font-size--x-large);
+}
+.afa-core-configurador__agenda-hoja ul {
+	margin: 0 0 var(--wp--preset--spacing--30);
+	padding: 0;
+	list-style: none;
+}
+.afa-core-configurador__agenda-hoja li {
+	display: flex;
+	justify-content: space-between;
+	gap: var(--wp--preset--spacing--40);
+	padding: var(--wp--preset--spacing--20) 0;
+	border-bottom: 1px solid var(--wp--preset--color--surface-high);
+	font-weight: 600;
+}
+.afa-core-configurador__agenda-hoja li small {
+	display: block;
+	font-size: var(--wp--preset--font-size--x-small);
+	font-weight: 400;
+	color: var(--wp--preset--color--contrast-muted);
+}
+.afa-core-configurador__agenda-suma {
+	display: flex;
+	justify-content: space-between;
+	margin: var(--wp--preset--spacing--30) 0;
+	font-family: var(--wp--preset--font-family--heading);
+	font-size: var(--wp--preset--font-size--large);
+	font-weight: 800;
+}
+.afa-core-configurador__agenda-condiciones {
+	margin: 0 0 var(--wp--preset--spacing--40);
+	padding: var(--wp--preset--spacing--30);
+	border-radius: 10px;
+	background-color: var(--wp--preset--color--soft-yellow);
+	font-size: var(--wp--preset--font-size--small);
+}
+.afa-core-configurador__agenda-botones {
+	display: grid;
+	gap: var(--wp--preset--spacing--20);
+	margin: 0;
+}
+.afa-core-configurador__agenda-botones a,
+.afa-core-configurador__agenda-botones button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 3rem;
+	border: 1.5px solid var(--wp--preset--color--primary);
+	border-radius: 9999px;
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--primary);
+	font: inherit;
+	font-weight: 700;
+	text-decoration: none;
+	cursor: pointer;
+}
+.afa-core-configurador__agenda-botones a {
+	background-color: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+}
+@media (prefers-reduced-motion: reduce) {
+	.afa-core-configurador__agenda-hueco.is-nuevo,
+	.afa-core-configurador__agenda-hoja {
+		animation: none;
 	}
 }
 
