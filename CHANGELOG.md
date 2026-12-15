@@ -11,6 +11,7 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 - Ilustración en la cabecera de la portada (024), dibujada para el tema y con un degradado que mantiene el contraste del texto. En móvil va en una franja al pie.
 
 ### Corregido
+- Configurador en móvil (025): la lista de actividades ya no tiene scroll propio y los avisos salen fijos abajo, con aspecto de aviso o de error. Botón «Quitar» distinto del de «Añadir». Contrato 1.16.0.
 - El botón «Descubre más» de la cabecera de la portada ya no aparece en escritorio.
 - Las casillas de los formularios ya no se encogen en móvil cuando su texto ocupa varias líneas.
 - El botón «Configura tu semana» solo aparece si hay una página publicada con la plantilla «Configurador de semana»; antes daba un 404.
