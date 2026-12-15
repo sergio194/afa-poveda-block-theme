@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.25
+Version: 0.2.26
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -285,13 +285,36 @@ body:not(.home) .afa-header .menu-item-home > .wp-block-navigation-item__content
 .afa-home-hero .afa-home-hero__content {
 	max-width: 36rem;
 }
-/* CTA «Descubre más»: solo móvil/tablet (Figma HOME-MOBILE) */
-.afa-home-hero__cta {
+/* Desde 782 px el texto se queda en la mitad izquierda, sobre la parte opaca
+   del degradado (sólido hasta el 46 %, 85 % al 54 %): contraste AA. */
+@media (min-width: 782px) {
+	.afa-home-hero .afa-home-hero__content {
+		max-width: min(36rem, 42vw);
+	}
+}
+/* CTA «Descubre más»: solo móvil/tablet (Figma HOME-MOBILE). Dos clases para
+   ganar a «body .is-layout-flex» del layout de botones. */
+.afa-home-hero .afa-home-hero__cta {
 	display: none;
 }
 @media (max-width: 781px) {
-	.afa-home-hero__cta {
+	.afa-home-hero .afa-home-hero__cta {
 		display: flex;
+	}
+	/* En móvil el texto ocupa todo el ancho: la ilustración pasa a una franja
+	   al pie (12rem) y el degradado del cover (lateral, inline en el bloque) se
+	   cambia por uno vertical, sólido bajo el texto. El !important vence al
+	   estilo inline que guarda el bloque. */
+	.afa-home-hero {
+		padding-bottom: 13rem !important;
+	}
+	.afa-home-hero > .wp-block-cover__image-background {
+		top: auto !important;
+		height: 12rem !important;
+		object-position: 90% 100% !important;
+	}
+	.afa-home-hero > .wp-block-cover__background {
+		background: linear-gradient(180deg, rgb(0, 91, 191) calc(100% - 12rem), rgba(0, 91, 191, 0) calc(100% - 8rem)) !important;
 	}
 }
 
