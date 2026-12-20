@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.36
+Version: 0.2.37
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -222,6 +222,12 @@ body:not(.home) .afa-header .menu-item-home > .wp-block-navigation-item__content
 .afa-plain-list li + li { margin-top: var(--wp--preset--spacing--20); }
 .afa-plain-list a { color: var(--wp--preset--color--contrast-muted); }
 .afa-plain-list a:hover { color: var(--wp--preset--color--primary); }
+/* Pie en tinta (reparto del color, 0.2.37): textos, enlaces y etiquetas en blanco. */
+.afa-footer :where(p, li, a, h2, h3, .is-style-afa-eyebrow) { color: var(--wp--preset--color--base); }
+.afa-footer .afa-plain-list a,
+.afa-footer .afa-icon,
+.afa-footer .afa-icon a { color: var(--wp--preset--color--base); }
+.afa-footer .afa-plain-list a:hover { color: var(--wp--preset--color--soft-yellow); }
 .afa-footer .afa-icon a { color: inherit; text-decoration: none; }
 .afa-footer .afa-icon a:hover { text-decoration: underline; }
 
@@ -438,7 +444,7 @@ body:not(.home) .afa-header .menu-item-home > .wp-block-navigation-item__content
 }
 /* Lateral superior: superficie; inferior: acento */
 .afa-home-avisos__side .wp-block-post:first-child .afa-home-aviso-card--side {
-	background: var(--wp--preset--color--surface-container);
+	background: var(--wp--preset--color--base);
 }
 .afa-home-avisos__side .wp-block-post:last-child:not(:first-child) .afa-home-aviso-card--side {
 	background: var(--wp--preset--color--accent);
@@ -560,27 +566,6 @@ body:not(.home) .afa-header .menu-item-home > .wp-block-navigation-item__content
 	}
 	.afa-home-news__list {
 		grid-template-columns: 1fr !important;
-	}
-}
-
-/* CTA comunidad: tratamiento móvil con acento (Figma HOME-MOBILE) */
-@media (max-width: 781px) {
-	.afa-home-cta {
-		background: var(--wp--preset--color--accent) !important;
-		color: var(--wp--preset--color--base);
-	}
-	.afa-home-cta .wp-block-heading,
-	.afa-home-cta p {
-		color: var(--wp--preset--color--base) !important;
-	}
-	.afa-home-cta .wp-block-button:not(.is-style-outline) .wp-block-button__link {
-		background: var(--wp--preset--color--base);
-		color: var(--wp--preset--color--primary);
-	}
-	.afa-home-cta .wp-block-button.is-style-outline .wp-block-button__link {
-		background: transparent;
-		color: var(--wp--preset--color--base);
-		border-color: var(--wp--preset--color--base);
 	}
 }
 
@@ -1465,13 +1450,13 @@ body.single-post .afa-header .wp-block-navigation-item a[href*="/noticias"] {
 }
 
 .afa-servicios-cta__btn-outline .wp-block-button__link {
-	border-color: var(--wp--preset--color--base);
-	color: var(--wp--preset--color--base);
+	border-color: var(--wp--preset--color--contrast);
+	color: var(--wp--preset--color--contrast);
 }
 
 .afa-servicios-cta__btn-outline .wp-block-button__link:hover {
-	background-color: transparent;
-	color: var(--wp--preset--color--base);
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--contrast);
 }
 
 .afa-servicio-hero {
@@ -2175,14 +2160,14 @@ body.page .afa-header .wp-block-navigation-item.current-menu-item a[href*="/serv
 	color: var(--wp--preset--color--green);
 }
 
-/* Banner de dudas: botón de contorno sobre fondo primary. */
+/* Banner de dudas: botón de contorno sobre sol suave (reparto del color, 0.2.37). */
 .afa-extra-dudas__btn-outline .wp-block-button__link {
-	border: 1px solid var(--wp--preset--color--base);
+	border: 1px solid var(--wp--preset--color--contrast);
 	background-color: transparent;
 }
 .afa-extra-dudas__btn-outline .wp-block-button__link:hover {
 	background-color: var(--wp--preset--color--base);
-	color: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--contrast);
 }
 
 .afa-listado-vacio {
@@ -2724,7 +2709,7 @@ textarea.afa-core-form__control {
 	padding: 0;
 }
 .afa-contacto__info {
-	background-color: var(--wp--preset--color--surface-container);
+	background-color: var(--wp--preset--color--primary-soft);
 }
 .afa-contacto__dato {
 	position: relative;
@@ -2765,7 +2750,7 @@ textarea.afa-core-form__control {
 	margin: 0;
 	padding: var(--wp--preset--spacing--20) var(--wp--preset--spacing--40);
 	border-radius: 9999px;
-	background-color: var(--wp--preset--color--surface-high);
+	background-color: var(--wp--preset--color--base);
 	color: var(--wp--preset--color--contrast);
 	font-weight: 600;
 }
@@ -4904,9 +4889,23 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 .afa-home-avisos__side .wp-block-post:last-child:not(:first-child) .afa-home-aviso-card--side :focus-visible {
 	outline-color: var(--wp--preset--color--sun);
 }
-@media (max-width: 781px) {
-	.afa-home-cta :focus-visible,
-	.afa-home-cta .afa-boton-socio .wp-block-button__link:focus-visible {
-		outline-color: var(--wp--preset--color--sun);
-	}
+
+/*
+ * Reparto del color (0.2.37): «¿Tienes alguna duda sobre los servicios?» en sol suave.
+ * La página Servicios guarda en la base de datos una copia del bloque con el fondo petróleo
+ * (no usa el patrón), así que el color se fuerza aquí para que coincida con el patrón nuevo.
+ */
+.afa-servicios-cta.has-background {
+	background-color: var(--wp--preset--color--soft-yellow) !important;
+}
+.afa-servicios-cta .wp-block-heading,
+.afa-servicios-cta p {
+	color: var(--wp--preset--color--contrast) !important;
+}
+.afa-servicios-cta .wp-block-button:not(.is-style-outline) .wp-block-button__link {
+	background-color: var(--wp--preset--color--primary) !important;
+	color: var(--wp--preset--color--base) !important;
+}
+.afa-servicios-cta .afa-servicios-cta__btn-outline .wp-block-button__link {
+	color: var(--wp--preset--color--contrast) !important;
 }

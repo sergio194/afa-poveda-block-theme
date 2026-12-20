@@ -9,8 +9,8 @@
  * @package afa-poveda
  */
 ?>
-<!-- wp:group {"className":"afa-contacto__card afa-contacto__info","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"backgroundColor":"surface-container","layout":{"type":"default"}} -->
-<div class="wp-block-group afa-contacto__card afa-contacto__info has-surface-container-background-color has-background"><!-- wp:heading {"level":2,"fontSize":"x-large","fontFamily":"heading"} -->
+<!-- wp:group {"className":"afa-contacto__card afa-contacto__info","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"backgroundColor":"primary-soft","layout":{"type":"default"}} -->
+<div class="wp-block-group afa-contacto__card afa-contacto__info has-primary-soft-background-color has-background"><!-- wp:heading {"level":2,"fontSize":"x-large","fontFamily":"heading"} -->
 <h2 class="wp-block-heading has-heading-font-family has-x-large-font-size"><?php esc_html_e( 'Información de contacto', 'afa-poveda' ); ?></h2>
 <!-- /wp:heading -->
 
