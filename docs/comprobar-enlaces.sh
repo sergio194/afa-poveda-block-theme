@@ -6,14 +6,14 @@
 #
 # Uso:
 #   docs/comprobar-enlaces.sh https://afapadrepoveda.org [ruta …]
-#   docs/comprobar-enlaces.sh http://localhost:10048 / /noticias/ /extraescolares/
+#   docs/comprobar-enlaces.sh http://localhost:<puerto> / /noticias/ /extraescolares/
 #
 # Sin rutas, revisa la portada, el archivo de noticias y el de extraescolares.
 # Sale con código 1 si hay algún enlace roto.
 
 set -u
 
-base="${1:?Indica la URL del sitio, p. ej. http://localhost:10048}"
+base="${1:?Indica la URL del sitio, p. ej. http://localhost:<puerto>}"
 base="${base%/}"
 shift
 paths=("$@")

@@ -16,7 +16,7 @@ php -l functions.php; for f in patterns/*.php; do php -l "$f"; done
 **Enlaces rotos** (nuevo, solo hace peticiones GET):
 
 ```bash
-docs/comprobar-enlaces.sh http://localhost:10048 / /noticias/ /extraescolares/ /contacto-afa/ /hazte-socio-2/ /calendario-escolar/ /sobre-nosotros/ /servicios-del-ampa/
+docs/comprobar-enlaces.sh http://localhost:<puerto> / /noticias/ /extraescolares/ /contacto-afa/ /hazte-socio-2/ /calendario-escolar/ /sobre-nosotros/ /servicios-del-ampa/
 ```
 
 Hoy debe listar solo `/aviso-legal/`, `/privacidad/`, `/cookies/` (páginas sin crear) y 4 fichas de ejemplo de la página Servicios (ver 014). Pásalo también contra producción cuando se publique.
@@ -67,7 +67,7 @@ Después, a mano:
 - [ ] `/servicios-del-ampa/`: fichas sin doble margen; pon una foto en una de ellas y comprueba que llega a los bordes.
 - [ ] Editor del sitio: ningún bloque «no válido» en la portada, la entrada y Hazte socio.
 - [ ] En un iPhone: carteles y botones.
-- [ ] Hazte socio: enviar una solicitud con datos «ZZ», ver el mensaje de éxito y los dos correos, y borrar la solicitud. En Local los correos se ven en Mailpit (`http://localhost:10045`): lo asegura `wp-content/mu-plugins/afa-local-sin-correo-real.php`, que no está en este repo ni se despliega. Sin ese archivo, MailPoet puede enviarlos de verdad.
+- [ ] Hazte socio: enviar una solicitud con datos «ZZ», ver el mensaje de éxito y los dos correos, y borrar la solicitud. En Local los correos se ven en Mailpit (Local → el sitio → *Tools* → *Mailpit*): lo asegura `wp-content/mu-plugins/afa-local-sin-correo-real.php`, que no está en este repo ni se despliega. Sin ese archivo, MailPoet puede enviarlos de verdad.
 - [ ] Servicios: cada ficha abre su servicio y no aparece ninguno de prueba.
 
 ## 014 · Enlaces internos y destinos — [spec](../specs/014-enlaces-internos/spec.md)
