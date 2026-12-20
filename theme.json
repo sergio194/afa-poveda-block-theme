@@ -19,19 +19,19 @@
 			"defaultGradients": false,
 			"defaultDuotone": false,
 			"palette": [
-				{ "name": "Primario", "slug": "primary", "color": "#005bbf" },
-				{ "name": "Acento", "slug": "accent", "color": "#1967d2" },
-				{ "name": "Primario suave", "slug": "primary-soft", "color": "#d9e5f4" },
-				{ "name": "Verde suave", "slug": "soft-green", "color": "#e6f4ea" },
+				{ "name": "Primario", "slug": "primary", "color": "#0b6470" },
+				{ "name": "Acento", "slug": "accent", "color": "#0e7480" },
+				{ "name": "Primario suave", "slug": "primary-soft", "color": "#d4ebed" },
+				{ "name": "Verde suave", "slug": "soft-green", "color": "#e8f2dc" },
 				{ "name": "Amarillo suave", "slug": "soft-yellow", "color": "#ffdf9e" },
-				{ "name": "Verde", "slug": "green", "color": "#1b6b45" },
+				{ "name": "Verde", "slug": "green", "color": "#33691e" },
 				{ "name": "Blanco", "slug": "base", "color": "#ffffff" },
-				{ "name": "Superficie", "slug": "surface", "color": "#f7f9ff" },
-				{ "name": "Superficie tarjeta", "slug": "surface-container", "color": "#f1f4fa" },
-				{ "name": "Superficie alta", "slug": "surface-high", "color": "#ebeef4" },
-				{ "name": "Contorno", "slug": "outline", "color": "#c1c6d6" },
-				{ "name": "Texto secundario", "slug": "contrast-muted", "color": "#414754" },
-				{ "name": "Texto", "slug": "contrast", "color": "#181c20" }
+				{ "name": "Superficie", "slug": "surface", "color": "#f5fafa" },
+				{ "name": "Superficie tarjeta", "slug": "surface-container", "color": "#eef4f4" },
+				{ "name": "Superficie alta", "slug": "surface-high", "color": "#e6eeee" },
+				{ "name": "Contorno", "slug": "outline", "color": "#bccbcc" },
+				{ "name": "Texto secundario", "slug": "contrast-muted", "color": "#3e4b4d" },
+				{ "name": "Texto", "slug": "contrast", "color": "#161d1e" }
 			]
 		},
 		"layout": {

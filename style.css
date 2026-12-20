@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.32
+Version: 0.2.33
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -63,7 +63,7 @@ Tags: block-theme, full-site-editing, blog, education, accessibility-ready
 	border-radius: var(--wp--preset--border-radius--small, 8px);
 	font-weight: 600;
 	text-decoration: none;
-	box-shadow: 0 4px 16px rgba(24, 28, 32, 0.18);
+	box-shadow: 0 4px 16px rgba(22, 29, 30, 0.18);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -314,7 +314,7 @@ body:not(.home) .afa-header .menu-item-home > .wp-block-navigation-item__content
 		object-position: 90% 100% !important;
 	}
 	.afa-home-hero > .wp-block-cover__background {
-		background: linear-gradient(180deg, rgb(0, 91, 191) calc(100% - 12rem), rgba(0, 91, 191, 0) calc(100% - 8rem)) !important;
+		background: linear-gradient(180deg, rgb(11,100,112) calc(100% - 12rem), rgba(11,100,112,0) calc(100% - 8rem)) !important;
 	}
 }
 
@@ -412,8 +412,8 @@ body:not(.home) .afa-header .menu-item-home > .wp-block-navigation-item__content
 	left: 12px;
 	padding: 4px 12px;
 	border-radius: 9999px;
-	background: #86f898;
-	color: #00722f;
+	background: var(--wp--preset--color--soft-yellow);
+	color: #5a4300;
 	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: var(--wp--custom--letter-spacing--label);
@@ -1403,7 +1403,7 @@ body.single-post .afa-header .wp-block-navigation-item a[href*="/noticias"] {
 .afa-servicio-card {
 	overflow: hidden;
 	height: 100%;
-	box-shadow: 0 1px 3px rgba(24, 28, 32, 0.08);
+	box-shadow: 0 1px 3px rgba(22, 29, 30, 0.08);
 }
 
 .afa-servicio-card__media {
@@ -1537,7 +1537,7 @@ body.single-post .afa-header .wp-block-navigation-item a[href*="/noticias"] {
 }
 
 /* Hex solo aquí: Figma pide ámbar/rojo para stats y no hay presets equivalentes. */
-.afa-servicio-stat--kcal .afa-servicio-stat__value { color: #9a6700; } /* contraste ≥ 4,5:1 sobre surface-container */
+.afa-servicio-stat--kcal .afa-servicio-stat__value { color: #8a5c00; } /* contraste ≥ 4,5:1 sobre surface-container */
 .afa-servicio-stat--protein .afa-servicio-stat__value { color: var(--wp--preset--color--primary); }
 .afa-servicio-stat--hc .afa-servicio-stat__value { color: var(--wp--preset--color--green); }
 .afa-servicio-stat--fat .afa-servicio-stat__value { color: #b3261e; }
@@ -2045,7 +2045,7 @@ body.page .afa-header .wp-block-navigation-item.current-menu-item a[href*="/serv
 	background-color: var(--wp--preset--color--base);
 	border: 1px solid var(--wp--preset--color--outline);
 	border-radius: 12px;
-	box-shadow: 0 1px 3px rgba(24, 28, 32, 0.08);
+	box-shadow: 0 1px 3px rgba(22, 29, 30, 0.08);
 }
 .afa-core-extraescolar-precios--completa .afa-core-extraescolar-precios__titulo {
 	margin: 0 0 var(--wp--preset--spacing--40);
@@ -2129,7 +2129,7 @@ body.page .afa-header .wp-block-navigation-item.current-menu-item a[href*="/serv
 	background-color: var(--wp--preset--color--base);
 	border-radius: 12px;
 	text-align: center;
-	box-shadow: 0 1px 3px rgba(24, 28, 32, 0.08);
+	box-shadow: 0 1px 3px rgba(22, 29, 30, 0.08);
 }
 .afa-core-extraescolar-requisitos__item::before {
 	content: "✓";
@@ -2239,7 +2239,7 @@ body.page .afa-header .wp-block-navigation-item.current-menu-item a[href*="/serv
 	background-color: var(--wp--preset--color--base);
 	border: 1px solid var(--wp--preset--color--outline);
 	border-radius: 16px;
-	box-shadow: 0 4px 16px rgba(24, 28, 32, 0.08);
+	box-shadow: 0 4px 16px rgba(22, 29, 30, 0.08);
 	overflow: hidden;
 }
 .afa-core-form *,
@@ -3640,10 +3640,10 @@ textarea.afa-core-form__control {
 		right: var(--wp--preset--spacing--30);
 		bottom: var(--wp--preset--spacing--30);
 		left: var(--wp--preset--spacing--30);
-		box-shadow: 0 4px 16px rgba(24, 28, 32, 0.2);
+		box-shadow: 0 4px 16px rgba(22, 29, 30, 0.2);
 	}
 	.afa-core-configurador__anuncio[data-tipo="error"] {
-		box-shadow: inset 0 0 0 1px #b3261e, 0 4px 16px rgba(24, 28, 32, 0.2);
+		box-shadow: inset 0 0 0 1px #b3261e, 0 4px 16px rgba(22, 29, 30, 0.2);
 	}
 }
 .afa-core-configurador__sin-resultados {
@@ -3795,7 +3795,7 @@ textarea.afa-core-form__control {
 	padding: var(--wp--preset--spacing--30) var(--wp--style--root--padding-right, 1rem);
 	background-color: var(--wp--preset--color--primary);
 	color: var(--wp--preset--color--base);
-	box-shadow: 0 6px 18px rgba(0, 41, 92, 0.25);
+	box-shadow: 0 6px 18px rgba(4, 40, 45, 0.25);
 }
 .afa-core-configurador__agenda-semana.is-fija {
 	position: fixed;
@@ -4154,7 +4154,7 @@ textarea.afa-core-form__control {
 	position: fixed;
 	inset: 0;
 	z-index: 60;
-	background-color: rgba(24, 28, 32, 0.45);
+	background-color: rgba(22, 29, 30, 0.45);
 }
 .afa-core-configurador__agenda-hoja {
 	position: fixed;
@@ -4266,7 +4266,7 @@ textarea.afa-core-form__control {
 
 .afa-hazte-actividad {
 	height: 100%;
-	box-shadow: 0 1px 3px rgba(24, 28, 32, 0.08);
+	box-shadow: 0 1px 3px rgba(22, 29, 30, 0.08);
 }
 
 .afa-hazte-pertenecer {
@@ -4343,7 +4343,7 @@ textarea.afa-core-form__control {
 
 .afa-hazte-ayuda {
 	height: 100%;
-	box-shadow: 0 1px 3px rgba(24, 28, 32, 0.08);
+	box-shadow: 0 1px 3px rgba(22, 29, 30, 0.08);
 }
 
 .afa-hazte-ayuda__icon-wrap {
@@ -4542,7 +4542,7 @@ body.single-afa_extraescolar .afa-header .wp-block-navigation-item a[href*="extr
 /* Contenedor a pantalla completa: fondo atenuado detrás del cajón (no hay texto encima). */
 .afa-header .wp-block-navigation__responsive-container.is-menu-open.disable-default-overlay {
 	padding: 0;
-	background: rgba(24, 28, 32, 0.45);
+	background: rgba(22, 29, 30, 0.45);
 }
 .afa-header .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-close,
 .afa-header .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog,
@@ -4561,7 +4561,7 @@ body.single-afa_extraescolar .afa-header .wp-block-navigation-item a[href*="extr
 	width: min(320px, 88vw);
 	height: 100%;
 	overflow-y: auto;
-	box-shadow: 0 0 24px rgba(24, 28, 32, 0.2);
+	box-shadow: 0 0 24px rgba(22, 29, 30, 0.2);
 }
 .afa-menu-movil {
 	box-sizing: border-box;

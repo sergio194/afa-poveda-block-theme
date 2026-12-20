@@ -7,6 +7,10 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+### Cambiado
+- Color principal: petróleo (`#0b6470`, acento `#0e7480`, suave `#d4ebed`, superficie `#f5fafa`) en lugar del azul `#005bbf`. Lo decide la AFA tras comparar variantes. Cambia también en el degradado de la cabecera, los iconos sociales y las ilustraciones.
+- Secundarios a juego con el petróleo: grises, bordes y textos sin el tinte azul (`#eef4f4`, `#e6eeee`, `#bccbcc`, `#3e4b4d`, `#161d1e`); verde de hoja (`#33691e`, suave `#e8f2dc`) para que no se confunda con el principal; la etiqueta «Destacado» pasa del verde fosforito al amarillo suave; las calorías del comedor, a `#8a5c00` para mantener 4,5:1. Todos los textos cumplen 4,5:1.
+
 ### Añadido
 - Agenda del configurador: «Cambiar curso» visible como píldora junto al curso (026). Contrato 1.19.0.
 - Agenda del configurador por días (026): cabecera de cada día, botón a la derecha de cada fila y día que se ve marcado en la semana. Contrato 1.18.0.
