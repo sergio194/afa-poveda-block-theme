@@ -19,19 +19,22 @@
 			"defaultGradients": false,
 			"defaultDuotone": false,
 			"palette": [
-				{ "name": "Primario", "slug": "primary", "color": "#0b6470" },
-				{ "name": "Acento", "slug": "accent", "color": "#0e7480" },
-				{ "name": "Primario suave", "slug": "primary-soft", "color": "#d4ebed" },
-				{ "name": "Verde suave", "slug": "soft-green", "color": "#e8f2dc" },
-				{ "name": "Amarillo suave", "slug": "soft-yellow", "color": "#ffdf9e" },
-				{ "name": "Verde", "slug": "green", "color": "#33691e" },
+				{ "name": "Petróleo", "slug": "primary", "color": "#00646e" },
+				{ "name": "Tinta", "slug": "accent", "color": "#0b4a52" },
+				{ "name": "Magenta", "slug": "magenta", "color": "#c2185b" },
+				{ "name": "Sol", "slug": "sun", "color": "#ffc928" },
+				{ "name": "Petróleo suave", "slug": "primary-soft", "color": "#d5ecee" },
+				{ "name": "Magenta suave", "slug": "magenta-soft", "color": "#fde4ec" },
+				{ "name": "Sol suave", "slug": "soft-yellow", "color": "#fff1c2" },
+				{ "name": "Hoja suave", "slug": "soft-green", "color": "#dff3e6" },
+				{ "name": "Hoja", "slug": "green", "color": "#1b7342" },
 				{ "name": "Blanco", "slug": "base", "color": "#ffffff" },
-				{ "name": "Superficie", "slug": "surface", "color": "#f5fafa" },
-				{ "name": "Superficie tarjeta", "slug": "surface-container", "color": "#eef4f4" },
-				{ "name": "Superficie alta", "slug": "surface-high", "color": "#e6eeee" },
-				{ "name": "Contorno", "slug": "outline", "color": "#bccbcc" },
-				{ "name": "Texto secundario", "slug": "contrast-muted", "color": "#3e4b4d" },
-				{ "name": "Texto", "slug": "contrast", "color": "#161d1e" }
+				{ "name": "Papel", "slug": "surface", "color": "#f6f8f7" },
+				{ "name": "Superficie tarjeta", "slug": "surface-container", "color": "#eef2f1" },
+				{ "name": "Superficie alta", "slug": "surface-high", "color": "#e5ebea" },
+				{ "name": "Contorno", "slug": "outline", "color": "#c3cecd" },
+				{ "name": "Texto secundario", "slug": "contrast-muted", "color": "#4a5f62" },
+				{ "name": "Texto", "slug": "contrast", "color": "#10393f" }
 			]
 		},
 		"layout": {
@@ -147,7 +150,7 @@
 			"button": {
 				"border": { "radius": "var(--wp--preset--border-radius--medium)" },
 				"color": {
-					"background": "var(--wp--preset--color--accent)",
+					"background": "var(--wp--preset--color--primary)",
 					"text": "var(--wp--preset--color--base)"
 				},
 				"spacing": {
@@ -161,7 +164,7 @@
 					"lineHeight": "var(--wp--custom--line-height--tight)"
 				},
 				":hover": {
-					"color": { "background": "var(--wp--preset--color--primary)" }
+					"color": { "background": "var(--wp--preset--color--accent)" }
 				},
 				":focus-visible": {
 					"outline": { "color": "var(--wp--preset--color--primary)", "offset": "2px", "style": "solid", "width": "2px" }

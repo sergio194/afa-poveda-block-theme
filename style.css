@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.35
+Version: 0.2.36
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -63,7 +63,7 @@ Tags: block-theme, full-site-editing, blog, education, accessibility-ready
 	border-radius: var(--wp--preset--border-radius--small, 8px);
 	font-weight: 600;
 	text-decoration: none;
-	box-shadow: 0 4px 16px rgba(22, 29, 30, 0.18);
+	box-shadow: 0 4px 16px rgba(16, 57, 63, 0.18);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -314,7 +314,7 @@ body:not(.home) .afa-header .menu-item-home > .wp-block-navigation-item__content
 		object-position: 90% 100% !important;
 	}
 	.afa-home-hero > .wp-block-cover__background {
-		background: linear-gradient(180deg, rgb(11,100,112) calc(100% - 12rem), rgba(11,100,112,0) calc(100% - 8rem)) !important;
+		background: linear-gradient(180deg, rgb(0,100,110) calc(100% - 12rem), rgba(0,100,110,0) calc(100% - 8rem)) !important;
 	}
 }
 
@@ -412,8 +412,8 @@ body:not(.home) .afa-header .menu-item-home > .wp-block-navigation-item__content
 	left: 12px;
 	padding: 4px 12px;
 	border-radius: 9999px;
-	background: var(--wp--preset--color--soft-yellow);
-	color: #5a4300;
+	background: var(--wp--preset--color--magenta);
+	color: var(--wp--preset--color--base);
 	font-size: var(--wp--preset--font-size--x-small);
 	font-weight: 600;
 	letter-spacing: var(--wp--custom--letter-spacing--label);
@@ -1058,7 +1058,7 @@ body:not(.home) .afa-header .menu-item-home > .wp-block-navigation-item__content
 	border: 1px dashed var(--wp--preset--color--outline);
 	border-radius: var(--wp--preset--border-radius--full);
 	background-color: var(--wp--preset--color--base);
-	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23414754' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%234a5f62' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
 	background-repeat: no-repeat;
 	background-position: right 12px center;
 	background-size: 16px;
@@ -1403,7 +1403,7 @@ body.single-post .afa-header .wp-block-navigation-item a[href*="/noticias"] {
 .afa-servicio-card {
 	overflow: hidden;
 	height: 100%;
-	box-shadow: 0 1px 3px rgba(22, 29, 30, 0.08);
+	box-shadow: 0 1px 3px rgba(16, 57, 63, 0.08);
 }
 
 .afa-servicio-card__media {
@@ -2045,7 +2045,7 @@ body.page .afa-header .wp-block-navigation-item.current-menu-item a[href*="/serv
 	background-color: var(--wp--preset--color--base);
 	border: 1px solid var(--wp--preset--color--outline);
 	border-radius: 12px;
-	box-shadow: 0 1px 3px rgba(22, 29, 30, 0.08);
+	box-shadow: 0 1px 3px rgba(16, 57, 63, 0.08);
 }
 .afa-core-extraescolar-precios--completa .afa-core-extraescolar-precios__titulo {
 	margin: 0 0 var(--wp--preset--spacing--40);
@@ -2129,7 +2129,7 @@ body.page .afa-header .wp-block-navigation-item.current-menu-item a[href*="/serv
 	background-color: var(--wp--preset--color--base);
 	border-radius: 12px;
 	text-align: center;
-	box-shadow: 0 1px 3px rgba(22, 29, 30, 0.08);
+	box-shadow: 0 1px 3px rgba(16, 57, 63, 0.08);
 }
 .afa-core-extraescolar-requisitos__item::before {
 	content: "✓";
@@ -2239,7 +2239,7 @@ body.page .afa-header .wp-block-navigation-item.current-menu-item a[href*="/serv
 	background-color: var(--wp--preset--color--base);
 	border: 1px solid var(--wp--preset--color--outline);
 	border-radius: 16px;
-	box-shadow: 0 4px 16px rgba(22, 29, 30, 0.08);
+	box-shadow: 0 4px 16px rgba(16, 57, 63, 0.08);
 	overflow: hidden;
 }
 .afa-core-form *,
@@ -2512,7 +2512,7 @@ textarea.afa-core-form__control {
 }
 .afa-core-form__enviar:hover,
 .afa-core-form__siguiente:hover {
-	background-color: var(--wp--preset--color--contrast);
+	background-color: var(--wp--preset--color--accent);
 }
 .afa-core-form .is-disabled,
 .afa-core-form button:disabled {
@@ -3640,10 +3640,10 @@ textarea.afa-core-form__control {
 		right: var(--wp--preset--spacing--30);
 		bottom: var(--wp--preset--spacing--30);
 		left: var(--wp--preset--spacing--30);
-		box-shadow: 0 4px 16px rgba(22, 29, 30, 0.2);
+		box-shadow: 0 4px 16px rgba(16, 57, 63, 0.2);
 	}
 	.afa-core-configurador__anuncio[data-tipo="error"] {
-		box-shadow: inset 0 0 0 1px #b3261e, 0 4px 16px rgba(22, 29, 30, 0.2);
+		box-shadow: inset 0 0 0 1px #b3261e, 0 4px 16px rgba(16, 57, 63, 0.2);
 	}
 }
 .afa-core-configurador__sin-resultados {
@@ -3809,7 +3809,7 @@ textarea.afa-core-form__control {
 	padding: var(--wp--preset--spacing--30) var(--wp--style--root--padding-right, 1rem);
 	background-color: var(--wp--preset--color--primary);
 	color: var(--wp--preset--color--base);
-	box-shadow: 0 6px 18px rgba(4, 40, 45, 0.25);
+	box-shadow: 0 6px 18px rgba(11, 74, 82, 0.25);
 }
 .afa-core-configurador__agenda-semana.is-fija {
 	position: fixed;
@@ -3968,7 +3968,7 @@ textarea.afa-core-form__control {
 }
 .afa-core-configurador__agenda button:focus-visible,
 .afa-core-configurador__agenda a:focus-visible {
-	outline: 3px solid var(--wp--preset--color--soft-yellow);
+	outline: 3px solid var(--wp--preset--color--sun);
 	outline-offset: 2px;
 }
 
@@ -4138,7 +4138,7 @@ textarea.afa-core-form__control {
 	color: var(--wp--preset--color--base);
 	font-size: var(--wp--preset--font-size--small);
 	font-weight: 600;
-	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+	box-shadow: 0 6px 20px rgba(16, 57, 63, 0.25);
 }
 .afa-core-configurador__agenda-aviso[hidden] {
 	display: none;
@@ -4146,7 +4146,7 @@ textarea.afa-core-form__control {
 .afa-core-configurador__agenda-aviso[data-tipo="error"] {
 	background-color: var(--wp--preset--color--base);
 	color: var(--wp--preset--color--contrast);
-	box-shadow: inset 0 0 0 2px #b3261e, 0 6px 20px rgba(0, 0, 0, 0.2);
+	box-shadow: inset 0 0 0 2px #b3261e, 0 6px 20px rgba(16, 57, 63, 0.2);
 }
 .afa-core-configurador__agenda-aviso p {
 	flex: 1;
@@ -4157,7 +4157,7 @@ textarea.afa-core-form__control {
 	padding: 0 var(--wp--preset--spacing--20);
 	border: 0;
 	background: none;
-	color: var(--wp--preset--color--soft-yellow);
+	color: var(--wp--preset--color--sun);
 	font: inherit;
 	font-weight: 800;
 	cursor: pointer;
@@ -4168,7 +4168,7 @@ textarea.afa-core-form__control {
 	position: fixed;
 	inset: 0;
 	z-index: 60;
-	background-color: rgba(22, 29, 30, 0.45);
+	background-color: rgba(16, 57, 63, 0.45);
 }
 .afa-core-configurador__agenda-hoja {
 	position: fixed;
@@ -4280,7 +4280,7 @@ textarea.afa-core-form__control {
 
 .afa-hazte-actividad {
 	height: 100%;
-	box-shadow: 0 1px 3px rgba(22, 29, 30, 0.08);
+	box-shadow: 0 1px 3px rgba(16, 57, 63, 0.08);
 }
 
 .afa-hazte-pertenecer {
@@ -4344,20 +4344,35 @@ textarea.afa-core-form__control {
 	padding: 0.75rem 1.25rem;
 	border: none;
 	border-radius: var(--wp--preset--border-radius--medium);
-	background: var(--wp--preset--color--primary);
-	color: var(--wp--preset--color--base);
 	font-weight: 600;
+}
+
+.afa-hazte-form input[type="submit"]:not(:disabled),
+.afa-hazte-form button[type="submit"]:not(:disabled),
+.afa-hazte-form .wpcf7-submit:not(:disabled),
+.afa-hazte-form .wpforms-submit:not(:disabled) {
+	background: var(--wp--preset--color--magenta);
+	color: var(--wp--preset--color--base);
 	cursor: pointer;
 }
 
-.afa-hazte-form input[type="submit"]:hover,
-.afa-hazte-form button[type="submit"]:hover {
-	background: var(--wp--preset--color--accent);
+.afa-hazte-form input[type="submit"]:not(:disabled):hover,
+.afa-hazte-form button[type="submit"]:not(:disabled):hover,
+.afa-hazte-form input[type="submit"]:not(:disabled):focus-visible,
+.afa-hazte-form button[type="submit"]:not(:disabled):focus-visible,
+.afa-hazte-form .wpcf7-submit:not(:disabled):hover,
+.afa-hazte-form .wpforms-submit:not(:disabled):hover {
+	background: var(--afa-magenta-hover);
+}
+
+.afa-hazte-form input[type="submit"]:focus-visible,
+.afa-hazte-form button[type="submit"]:focus-visible {
+	outline-color: var(--wp--preset--color--magenta);
 }
 
 .afa-hazte-ayuda {
 	height: 100%;
-	box-shadow: 0 1px 3px rgba(22, 29, 30, 0.08);
+	box-shadow: 0 1px 3px rgba(16, 57, 63, 0.08);
 }
 
 .afa-hazte-ayuda__icon-wrap {
@@ -4556,7 +4571,7 @@ body.single-afa_extraescolar .afa-header .wp-block-navigation-item a[href*="extr
 /* Contenedor a pantalla completa: fondo atenuado detrás del cajón (no hay texto encima). */
 .afa-header .wp-block-navigation__responsive-container.is-menu-open.disable-default-overlay {
 	padding: 0;
-	background: rgba(22, 29, 30, 0.45);
+	background: rgba(16, 57, 63, 0.45);
 }
 .afa-header .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-close,
 .afa-header .is-menu-open.disable-default-overlay .wp-block-navigation__responsive-dialog,
@@ -4575,7 +4590,7 @@ body.single-afa_extraescolar .afa-header .wp-block-navigation-item a[href*="extr
 	width: min(320px, 88vw);
 	height: 100%;
 	overflow-y: auto;
-	box-shadow: 0 0 24px rgba(22, 29, 30, 0.2);
+	box-shadow: 0 0 24px rgba(16, 57, 63, 0.2);
 }
 .afa-menu-movil {
 	box-sizing: border-box;
@@ -4835,11 +4850,15 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 .afa-core-color--soft-green {
 	--afa-categoria-texto: var(--wp--preset--color--green);
 }
+.afa-core-color--magenta-soft {
+	--afa-categoria-texto: var(--wp--preset--color--magenta);
+}
 .afa-core-color--primary,
 .afa-core-color--accent,
 .afa-core-color--green,
 .afa-core-color--contrast,
-.afa-core-color--contrast-muted {
+.afa-core-color--contrast-muted,
+.afa-core-color--magenta {
 	--afa-categoria-texto: var(--wp--preset--color--base);
 }
 .afa-news-card__cat a.has-afa-core-color,
@@ -4851,4 +4870,43 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 .afa-core-extraescolar-etiqueta__categoria.has-afa-core-color {
 	background: var(--afa-core-categoria-color);
 	color: var(--afa-categoria-texto);
+}
+
+/*
+ * Magenta del plumín (paleta Plumín, 0.2.36): solo para «Hazte socio», una acción por pantalla,
+ * y la etiqueta «Destacado». El resto de botones son petróleo (theme.json).
+ */
+:root {
+	--afa-magenta-hover: #9e1149;
+}
+.afa-boton-socio .wp-block-button__link {
+	background-color: var(--wp--preset--color--magenta);
+	color: var(--wp--preset--color--base);
+}
+.afa-boton-socio .wp-block-button__link:hover,
+.afa-boton-socio .wp-block-button__link:focus-visible {
+	background-color: var(--afa-magenta-hover);
+	color: var(--wp--preset--color--base);
+}
+.afa-boton-socio .wp-block-button__link:focus-visible {
+	outline-color: var(--wp--preset--color--magenta);
+}
+
+/*
+ * Foco «sol» (#ffc928) sobre superficies oscuras (petróleo, tinta, texto):
+ * el foco por defecto en petróleo queda invisible sobre esos fondos (contraste < 3:1).
+ */
+.has-primary-background-color :focus-visible,
+.has-accent-background-color :focus-visible,
+.has-contrast-background-color :focus-visible,
+.is-style-afa-card-accent :focus-visible,
+.afa-home-hero :focus-visible,
+.afa-home-avisos__side .wp-block-post:last-child:not(:first-child) .afa-home-aviso-card--side :focus-visible {
+	outline-color: var(--wp--preset--color--sun);
+}
+@media (max-width: 781px) {
+	.afa-home-cta :focus-visible,
+	.afa-home-cta .afa-boton-socio .wp-block-button__link:focus-visible {
+		outline-color: var(--wp--preset--color--sun);
+	}
 }

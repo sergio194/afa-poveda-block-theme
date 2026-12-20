@@ -21,7 +21,7 @@
 <p class="afa-footer__tagline"><?php esc_html_e( 'Trabajando por una educación de calidad y una comunidad escolar unida.', 'afa-poveda' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:social-links {"iconColor":"primary","iconColorValue":"#0b6470","size":"has-normal-icon-size","className":"afa-footer__social is-style-logos-only","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|40"}}}} -->
+<!-- wp:social-links {"iconColor":"primary","iconColorValue":"#00646e","size":"has-normal-icon-size","className":"afa-footer__social is-style-logos-only","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|40"}}}} -->
 <ul class="wp-block-social-links has-normal-icon-size has-icon-color afa-footer__social is-style-logos-only"><!-- wp:social-link {"url":"#","service":"instagram"} /-->
 
 <!-- wp:social-link {"url":"#","service":"facebook"} /-->

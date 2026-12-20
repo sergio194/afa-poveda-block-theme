@@ -23,3 +23,7 @@
 ## Resultado
 
 Contraste calculado para los 13 colores: entre 5,07 y 17,13. Sin desbordes a 390, 900 y 1280 px.
+
+## Cambio de paleta «Plumín» (tema 0.2.36, 2026-12-20)
+
+Nuevos presets que se pueden elegir como color de categoría: `magenta` (texto blanco, 5,87:1), `magenta-soft` (texto magenta, 4,89:1) y `sun` (texto `contrast`, 8,12:1). `soft-yellow` pasa a `#fff1c2` y `soft-green` a `#dff3e6`; sus textos siguen por encima de 4,5:1.

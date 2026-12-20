@@ -19,8 +19,8 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"blockGap":"var:preset|spacing|40"}}} -->
-<div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/hazte-socio/"><?php esc_html_e( 'Hazte Socio Ahora', 'afa-poveda' ); ?></a></div>
+<div class="wp-block-buttons"><!-- wp:button {"className":"afa-boton-socio"} -->
+<div class="wp-block-button afa-boton-socio"><a class="wp-block-button__link wp-element-button" href="/hazte-socio/"><?php esc_html_e( 'Hazte Socio Ahora', 'afa-poveda' ); ?></a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->

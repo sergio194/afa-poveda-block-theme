@@ -8,6 +8,7 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Cambiado
+- Paleta «Plumín» (0.2.36), sacada de los colores del plumín del logo. Petróleo `#00646e` (el del logo) para la estructura y los botones; tinta `#0b4a52` como acento y para las superficies oscuras; textos en tinta oscura `#10393f` y `#4a5f62`. Nuevos: magenta `#c2185b` (suave `#fde4ec`) solo para «Hazte socio» (clase `afa-boton-socio`) y la etiqueta «Destacado»; sol `#ffc928` para el foco sobre fondos oscuros y en las ilustraciones; sol suave `#fff1c2`. La hoja pasa a `#1b7342` (suave `#dff3e6`) y el fondo, a papel neutro `#f6f8f7`. El botón por defecto es petróleo, con tinta al pasar el ratón. Todos los textos cumplen 4,5:1 sobre todos los fondos de la paleta.
 - Color principal: petróleo (`#0b6470`, acento `#0e7480`, suave `#d4ebed`, superficie `#f5fafa`) en lugar del azul `#005bbf`. Lo decide la AFA tras comparar variantes. Cambia también en el degradado de la cabecera, los iconos sociales y las ilustraciones.
 - Secundarios a juego con el petróleo: grises, bordes y textos sin el tinte azul (`#eef4f4`, `#e6eeee`, `#bccbcc`, `#3e4b4d`, `#161d1e`); verde de hoja (`#33691e`, suave `#e8f2dc`) para que no se confunda con el principal; la etiqueta «Destacado» pasa del verde fosforito al amarillo suave; las calorías del comedor, a `#8a5c00` para mantener 4,5:1. Todos los textos cumplen 4,5:1.
 
