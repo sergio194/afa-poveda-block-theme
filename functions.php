@@ -45,6 +45,42 @@ function afa_poveda_enqueue_styles() {
 add_action( 'wp_enqueue_scripts', 'afa_poveda_enqueue_styles' );
 
 /**
+ * URL de una imagen del tema con la versión del tema (?ver=).
+ *
+ * El hosting sirve las imágenes con caché de un año: sin la versión en la URL,
+ * el navegador sigue enseñando la imagen vieja después de un despliegue.
+ *
+ * @param string $path Ruta dentro del tema, p. ej. assets/images/home-hero.svg.
+ * @return string
+ */
+function afa_poveda_asset_uri( $path ) {
+	return add_query_arg( 'ver', wp_get_theme()->get( 'Version' ), get_theme_file_uri( $path ) );
+}
+
+/**
+ * Pone la versión del tema a las imágenes del tema que el contenido guarda en la base de datos
+ * (copias de patrones en páginas, como la ilustración de Hazte socio), por la misma caché de un año.
+ *
+ * @param string $block_content HTML del bloque.
+ * @return string
+ */
+function afa_poveda_asset_version_in_content( $block_content ) {
+	$base = get_theme_file_uri( 'assets/' );
+	if ( false === strpos( $block_content, $base ) ) {
+		return $block_content;
+	}
+	$ver = rawurlencode( wp_get_theme()->get( 'Version' ) );
+	return preg_replace(
+		'#(' . preg_quote( $base, '#' ) . '[^"\'?\s)]+\.(?:svg|png|jpe?g|webp))(?=["\'\s)])#',
+		'$1?ver=' . $ver,
+		$block_content
+	);
+}
+add_filter( 'render_block_core/image', 'afa_poveda_asset_version_in_content' );
+add_filter( 'render_block_core/cover', 'afa_poveda_asset_version_in_content' );
+add_filter( 'render_block_core/html', 'afa_poveda_asset_version_in_content' );
+
+/**
  * Categoría propia para los patterns del tema.
  */
 function afa_poveda_pattern_categories() {

@@ -9,8 +9,8 @@
  * @package afa-poveda
  */
 
-$avatar = esc_url( get_theme_file_uri( 'assets/icons/avatar-placeholder.svg' ) );
-$icon   = esc_url( get_theme_file_uri( 'assets/icons/icon-organigrama.svg' ) );
+$avatar = esc_url( afa_poveda_asset_uri( 'assets/icons/avatar-placeholder.svg' ) );
+$icon   = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-organigrama.svg' ) );
 
 /**
  * Tarjeta de cargo (avatar + nombre + rol).

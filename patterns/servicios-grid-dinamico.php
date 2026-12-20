@@ -9,7 +9,7 @@
  * @package afa-poveda
  */
 
-$icon = esc_url( get_theme_file_uri( 'assets/icons/icon-clock.svg' ) );
+$icon = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-clock.svg' ) );
 ?>
 <!-- wp:group {"align":"wide","className":"afa-servicios-grid afa-servicios-query","style":{"spacing":{"blockGap":"var:preset|spacing|50"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide afa-servicios-grid afa-servicios-query"><!-- wp:query {"queryId":12,"query":{"perPage":12,"pages":0,"offset":0,"postType":"afa_servicio","order":"asc","orderBy":"title","inherit":false}} -->

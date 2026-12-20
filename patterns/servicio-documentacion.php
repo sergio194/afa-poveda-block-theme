@@ -9,8 +9,8 @@
  * @package afa-poveda
  */
 
-$folder = esc_url( get_theme_file_uri( 'assets/icons/icon-folder.svg' ) );
-$pdf    = esc_url( get_theme_file_uri( 'assets/icons/icon-pdf.svg' ) );
+$folder = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-folder.svg' ) );
+$pdf    = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-pdf.svg' ) );
 
 $docs = array(
 	__( 'Reglamento del Comedor', 'afa-poveda' ),

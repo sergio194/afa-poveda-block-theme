@@ -8,6 +8,7 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 ## [Unreleased]
 
 ### Cambiado
+- Segundo reparto del color (0.2.38): las etiquetas de sección toman el tono de su tema (hazte socio en magenta suave, noticias en sol suave, servicios sigue en hoja); las seis fichas de «Qué hacemos por el cole» llevan sol, hoja, petróleo y magenta suaves; la cifra de la cuota, en sol sobre el petróleo; y los títulos de columna del pie, en sol. El color se fuerza desde `style.css` porque la página «Hazte socio» guarda una copia del patrón.
 - Reparto del color (0.2.37): fondo de la página y tarjetas en blanco, en vez de gris; los accesos rápidos de la portada, cada uno con un tono suave del plumín (sol, hoja, petróleo y magenta); «¿Quieres participar?» y los bloques de dudas de Servicios y Extraescolares, en sol suave (también en móvil, donde antes eran oscuros); el panel de Contacto, en petróleo suave; el pie, en tinta con textos e iconos en blanco. Los grises quedan para piezas de uso: filtros, calendario y tablas del configurador.
 - Paleta «Plumín» (0.2.36), sacada de los colores del plumín del logo. Petróleo `#00646e` (el del logo) para la estructura y los botones; tinta `#0b4a52` como acento y para las superficies oscuras; textos en tinta oscura `#10393f` y `#4a5f62`. Nuevos: magenta `#c2185b` (suave `#fde4ec`) solo para «Hazte socio» (clase `afa-boton-socio`) y la etiqueta «Destacado»; sol `#ffc928` para el foco sobre fondos oscuros y en las ilustraciones; sol suave `#fff1c2`. La hoja pasa a `#1b7342` (suave `#dff3e6`) y el fondo, a papel neutro `#f6f8f7`. El botón por defecto es petróleo, con tinta al pasar el ratón. Todos los textos cumplen 4,5:1 sobre todos los fondos de la paleta.
 - Color principal: petróleo (`#0b6470`, acento `#0e7480`, suave `#d4ebed`, superficie `#f5fafa`) en lugar del azul `#005bbf`. Lo decide la AFA tras comparar variantes. Cambia también en el degradado de la cabecera, los iconos sociales y las ilustraciones.
@@ -21,6 +22,7 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 - Ilustración en la cabecera de la portada (024), dibujada para el tema y con un degradado que mantiene el contraste del texto. En móvil va en una franja al pie.
 
 ### Corregido
+- Las imágenes del tema llevan la versión en la URL (`?ver=`), también las que el contenido guarda en la base de datos (0.2.38). El hosting las sirve con caché de un año, y tras el cambio de paleta el navegador seguía enseñando la ilustración de la portada con los colores antiguos.
 
 - Fichas de extraescolares en móvil: el bloque de arriba se salía 9 px por la derecha (relleno automático de los bloques con fondo) y la foto tapaba la etiqueta y el título. Sin relleno exterior y foto en una franja de 12rem.
 

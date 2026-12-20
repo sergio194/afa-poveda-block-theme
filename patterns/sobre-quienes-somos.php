@@ -9,7 +9,7 @@
  * @package afa-poveda
  */
 
-$icon = esc_url( get_theme_file_uri( 'assets/icons/icon-quienes.svg' ) );
+$icon = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-quienes.svg' ) );
 ?>
 <!-- wp:group {"align":"wide","className":"afa-sobre-quienes","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignwide afa-sobre-quienes"><!-- wp:group {"className":"afa-sobre-heading","style":{"spacing":{"blockGap":"var:preset|spacing|30"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->

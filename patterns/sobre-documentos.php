@@ -9,7 +9,7 @@
  * @package afa-poveda
  */
 
-$pdf = esc_url( get_theme_file_uri( 'assets/icons/icon-pdf.svg' ) );
+$pdf = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-pdf.svg' ) );
 
 $docs = array(
 	array(

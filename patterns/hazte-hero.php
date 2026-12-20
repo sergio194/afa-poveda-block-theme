@@ -9,7 +9,7 @@
  * @package afa-poveda
  */
 
-$illu = esc_url( get_theme_file_uri( 'assets/icons/hazte-hero-illustration.svg' ) );
+$illu = esc_url( afa_poveda_asset_uri( 'assets/icons/hazte-hero-illustration.svg' ) );
 ?>
 <!-- wp:columns {"align":"wide","className":"afa-hazte-hero","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|50","left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns alignwide afa-hazte-hero"><!-- wp:column {"width":"50%","style":{"spacing":{"blockGap":"var:preset|spacing|40"}}} -->

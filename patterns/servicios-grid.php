@@ -9,10 +9,10 @@
  * @package afa-poveda
  */
 
-$icon_comedor = esc_url( get_theme_file_uri( 'assets/icons/icon-comedor.svg' ) );
-$icon_extra   = esc_url( get_theme_file_uri( 'assets/icons/icon-extraescolares.svg' ) );
-$icon_cal     = esc_url( get_theme_file_uri( 'assets/icons/icon-calendario.svg' ) );
-$icon_vol     = esc_url( get_theme_file_uri( 'assets/icons/icon-voluntarios.svg' ) );
+$icon_comedor = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-comedor.svg' ) );
+$icon_extra   = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-extraescolares.svg' ) );
+$icon_cal     = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-calendario.svg' ) );
+$icon_vol     = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-voluntarios.svg' ) );
 
 $cards = array(
 	array(

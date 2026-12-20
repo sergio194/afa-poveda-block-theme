@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.37
+Version: 0.2.38
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -4908,4 +4908,45 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 }
 .afa-servicios-cta .afa-servicios-cta__btn-outline .wp-block-button__link {
 	color: var(--wp--preset--color--contrast) !important;
+}
+
+/*
+ * Segundo reparto del color (0.2.38): la paleta ya estaba en los bloques grandes, pero las piezas
+ * pequeñas seguían todas en petróleo. Cada sección toma el tono de lo que cuenta: hoja para
+ * servicios, magenta para hazte socio (como su botón) y sol para noticias. La página «Hazte socio»
+ * guarda una copia del patrón en la base de datos, así que el color se fuerza aquí (como en 0.2.37).
+ */
+.afa-hazte-hero__eyebrow {
+	background-color: var(--wp--preset--color--magenta-soft) !important;
+	color: var(--wp--preset--color--magenta) !important;
+}
+.afa-news-hero__eyebrow {
+	background-color: var(--wp--preset--color--soft-yellow) !important;
+	color: var(--wp--preset--color--contrast) !important;
+}
+
+/* «Qué hacemos por el cole»: seis fichas, tres tonos por fila, sin repetir el de arriba. */
+.afa-hazte-que-hacemos__row:nth-of-type(1) .wp-block-column:nth-child(1) .afa-hazte-actividad,
+.afa-hazte-que-hacemos__row:nth-of-type(2) .wp-block-column:nth-child(2) .afa-hazte-actividad {
+	background-color: var(--wp--preset--color--soft-yellow) !important;
+}
+.afa-hazte-que-hacemos__row:nth-of-type(1) .wp-block-column:nth-child(2) .afa-hazte-actividad,
+.afa-hazte-que-hacemos__row:nth-of-type(2) .wp-block-column:nth-child(3) .afa-hazte-actividad {
+	background-color: var(--wp--preset--color--soft-green) !important;
+}
+.afa-hazte-que-hacemos__row:nth-of-type(1) .wp-block-column:nth-child(3) .afa-hazte-actividad {
+	background-color: var(--wp--preset--color--primary-soft) !important;
+}
+.afa-hazte-que-hacemos__row:nth-of-type(2) .wp-block-column:nth-child(1) .afa-hazte-actividad {
+	background-color: var(--wp--preset--color--magenta-soft) !important;
+}
+
+/* Cuota: la cifra en sol sobre el petróleo (contraste ≥ 4,5:1). */
+.afa-hazte-pertenecer__cuota p.has-x-large-font-size {
+	color: var(--wp--preset--color--sun) !important;
+}
+
+/* Pie: los títulos de columna en sol (sol sobre tinta: 6,45:1). */
+.afa-footer h2.is-style-afa-eyebrow {
+	color: var(--wp--preset--color--sun);
 }

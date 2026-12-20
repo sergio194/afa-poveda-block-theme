@@ -9,7 +9,7 @@
  * @package afa-poveda
  */
 
-$icon = esc_url( get_theme_file_uri( 'assets/icons/icon-actividades.svg' ) );
+$icon = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-actividades.svg' ) );
 
 $actividades = array(
 	__( 'Reuniones mensuales con el claustro de profesores y la dirección del centro.', 'afa-poveda' ),
