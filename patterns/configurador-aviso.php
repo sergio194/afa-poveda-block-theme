@@ -15,6 +15,6 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"fontSize":"small"} -->
-<p class="has-small-font-size"><?php esc_html_e( 'Los precios mostrados son para socios de la AFA. Hazte socio para beneficiarte de las cuotas reducidas.', 'afa-poveda' ); ?> <a href="/hazte-socio/"><?php esc_html_e( 'Hazte socio', 'afa-poveda' ); ?></a></p>
+<p class="has-small-font-size"><?php esc_html_e( 'Las familias socias de la AFA pagan cuotas más bajas. En «Precios», elige si sois socios para ver las vuestras.', 'afa-poveda' ); ?> <a href="/hazte-socio/"><?php esc_html_e( 'Hazte socio', 'afa-poveda' ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->

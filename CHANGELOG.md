@@ -12,6 +12,7 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 - Secundarios a juego con el petróleo: grises, bordes y textos sin el tinte azul (`#eef4f4`, `#e6eeee`, `#bccbcc`, `#3e4b4d`, `#161d1e`); verde de hoja (`#33691e`, suave `#e8f2dc`) para que no se confunda con el principal; la etiqueta «Destacado» pasa del verde fosforito al amarillo suave; las calorías del comedor, a `#8a5c00` para mantener 4,5:1. Todos los textos cumplen 4,5:1.
 
 ### Añadido
+- Configurador con precios de socio y de no socio (027, 0.2.35): el aviso de cuotas ya no dice que los precios son de socio, y el selector «Precios» del plugin va en la primera fila junto al curso y, en la agenda, separado de lo de debajo. Contrato 1.20.0.
 - Agenda del configurador: «Cambiar curso» visible como píldora junto al curso (026). Contrato 1.19.0.
 - Agenda del configurador por días (026): cabecera de cada día, botón a la derecha de cada fila y día que se ve marcado en la semana. Contrato 1.18.0.
 - Agenda del configurador en móvil (026): curso primero, un botón por día en cada actividad, semana y cuota siempre arriba, aviso con «Deshacer» y resumen en hoja inferior. Contrato 1.17.0.

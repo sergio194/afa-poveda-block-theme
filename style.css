@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.33
+Version: 0.2.35
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -3687,6 +3687,15 @@ textarea.afa-core-form__control {
 	.afa-core-configurador.is-visual > .afa-core-configurador__filtro {
 		grid-column: 1 / -1;
 	}
+	/* Curso y «Precios» (plugin spec 030) en la primera fila: el panel ocupa de la 2 en adelante. */
+	.afa-core-configurador.is-visual:has(> .afa-core-configurador__filtro--socio) > .afa-core-configurador__filtro:not(.afa-core-configurador__filtro--socio) {
+		grid-column: 1;
+		grid-row: 1;
+	}
+	.afa-core-configurador.is-visual > .afa-core-configurador__filtro--socio {
+		grid-column: 2;
+		grid-row: 1;
+	}
 	.afa-core-configurador.is-visual > .afa-core-configurador__panel {
 		grid-column: 1;
 		grid-row: 2 / span 5;
@@ -3748,6 +3757,11 @@ textarea.afa-core-form__control {
 	.afa-core-configurador.has-agenda .afa-core-configurador__agenda {
 		display: block;
 	}
+}
+/* Selector «Precios» que el JS copia arriba de la agenda (plugin spec 030, contrato 1.20.0): separado
+ * de lo que va debajo, que la agenda vuelve a pintar. */
+.afa-core-configurador__agenda > .afa-core-configurador__filtro--socio {
+	margin-bottom: var(--wp--preset--spacing--40);
 }
 .afa-core-configurador__agenda-cursos h2,
 .afa-core-configurador__agenda-titulo h2 {
