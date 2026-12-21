@@ -9,8 +9,8 @@
 			"radius": "var(--wp--preset--border-radius--medium)"
 		},
 		"color": {
-			"background": "var(--wp--preset--color--accent)",
-			"text": "var(--wp--preset--color--base)"
+			"background": "var(--wp--preset--color--primary-soft)",
+			"text": "var(--wp--preset--color--accent)"
 		},
 		"shadow": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
 		"spacing": {
@@ -24,10 +24,10 @@
 		},
 		"elements": {
 			"heading": {
-				"color": { "text": "var(--wp--preset--color--base)" }
+				"color": { "text": "var(--wp--preset--color--accent)" }
 			},
 			"link": {
-				"color": { "text": "var(--wp--preset--color--base)" }
+				"color": { "text": "var(--wp--preset--color--accent)" }
 			},
 			"button": {
 				"color": {

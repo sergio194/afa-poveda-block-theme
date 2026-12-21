@@ -10,18 +10,18 @@
  * @package afa-poveda
  */
 ?>
-<!-- wp:group {"tagName":"footer","className":"afa-footer","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|50"}}},"backgroundColor":"accent","textColor":"base","layout":{"type":"constrained"}} -->
-<footer class="wp-block-group afa-footer has-base-color has-accent-background-color has-text-color has-background" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:columns {"align":"wide","className":"afa-footer__cols","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
+<!-- wp:group {"tagName":"footer","className":"afa-footer","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|50"}}},"backgroundColor":"primary-soft","textColor":"accent","layout":{"type":"constrained"}} -->
+<footer class="wp-block-group afa-footer has-accent-color has-primary-soft-background-color has-text-color has-background" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:columns {"align":"wide","className":"afa-footer__cols","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
 <div class="wp-block-columns alignwide afa-footer__cols"><!-- wp:column {"style":{"spacing":{"blockGap":"var:preset|spacing|40"}}} -->
-<div class="wp-block-column"><!-- wp:paragraph {"className":"afa-footer__brand","style":{"typography":{"fontWeight":"700","lineHeight":"1.3"}},"textColor":"base","fontSize":"x-large","fontFamily":"heading"} -->
-<p class="afa-footer__brand has-base-color has-text-color has-heading-font-family has-x-large-font-size" style="font-weight:700;line-height:1.3"><?php esc_html_e( 'AFA Padre Poveda', 'afa-poveda' ); ?></p>
+<div class="wp-block-column"><!-- wp:paragraph {"className":"afa-footer__brand","style":{"typography":{"fontWeight":"700","lineHeight":"1.3"}},"textColor":"accent","fontSize":"x-large","fontFamily":"heading"} -->
+<p class="afa-footer__brand has-accent-color has-text-color has-heading-font-family has-x-large-font-size" style="font-weight:700;line-height:1.3"><?php esc_html_e( 'AFA Padre Poveda', 'afa-poveda' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"afa-footer__tagline"} -->
 <p class="afa-footer__tagline"><?php esc_html_e( 'Trabajando por una educación de calidad y una comunidad escolar unida.', 'afa-poveda' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:social-links {"iconColor":"base","iconColorValue":"#ffffff","size":"has-normal-icon-size","className":"afa-footer__social is-style-logos-only","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|40"}}}} -->
+<!-- wp:social-links {"iconColor":"accent","iconColorValue":"#123c38","size":"has-normal-icon-size","className":"afa-footer__social is-style-logos-only","style":{"spacing":{"blockGap":{"left":"var:preset|spacing|40"}}}} -->
 <ul class="wp-block-social-links has-normal-icon-size has-icon-color afa-footer__social is-style-logos-only"><!-- wp:social-link {"url":"#","service":"instagram"} /-->
 
 <!-- wp:social-link {"url":"#","service":"facebook"} /-->

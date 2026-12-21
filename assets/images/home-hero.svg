@@ -2,15 +2,15 @@
   <!-- Ilustración propia de la cabecera de la portada (tema afa-poveda). Colores de theme.json. -->
   <defs>
     <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#d5ecee"/>
-      <stop offset="1" stop-color="#f6f8f7"/>
+      <stop offset="0" stop-color="#5fd0bc"/>
+      <stop offset="1" stop-color="#a8e6da"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="480" fill="url(#cielo)"/>
 
   <!-- Olas de arriba -->
-  <path d="M0 0h1200v70c-120 40-240 10-360-20S580 0 460 40 200 90 0 50z" fill="#0b4a52"/>
-  <path d="M0 0h1200v38c-140 30-260 0-380-18S560 10 430 34 190 60 0 28z" fill="#00646e"/>
+  <path d="M0 0h1200v70c-120 40-240 10-360-20S580 0 460 40 200 90 0 50z" fill="#ff8a70"/>
+  <path d="M0 0h1200v38c-140 30-260 0-380-18S560 10 430 34 190 60 0 28z" fill="#27ab97"/>
 
   <!-- Sol -->
   <circle cx="1090" cy="120" r="46" fill="#ffc928"/>
@@ -27,37 +27,37 @@
   <!-- Colegio -->
   <g>
     <rect x="760" y="230" width="230" height="160" fill="#ffffff"/>
-    <path d="M745 236l130-76 130 76z" fill="#00646e"/>
+    <path d="M745 236l130-76 130 76z" fill="#09524c"/>
     <circle cx="875" cy="206" r="20" fill="#ffffff"/>
-    <path d="M875 194v12l9 6" stroke="#00646e" stroke-width="4" stroke-linecap="round" fill="none"/>
-    <path d="M875 160v-44" stroke="#4a5f62" stroke-width="4"/>
-    <path d="M877 118h38l-10 10 10 10h-38z" fill="#1b7342"/>
-    <g fill="#d5ecee">
+    <path d="M875 194v12l9 6" stroke="#09524c" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M875 160v-44" stroke="#23403c" stroke-width="4"/>
+    <path d="M877 118h38l-10 10 10 10h-38z" fill="#115430"/>
+    <g fill="#5fd0bc">
       <rect x="782" y="256" width="40" height="36" rx="4"/>
       <rect x="928" y="256" width="40" height="36" rx="4"/>
       <rect x="782" y="314" width="40" height="36" rx="4"/>
       <rect x="928" y="314" width="40" height="36" rx="4"/>
     </g>
-    <rect x="850" y="318" width="50" height="72" rx="25" fill="#0b4a52"/>
+    <rect x="850" y="318" width="50" height="72" rx="25" fill="#123c38"/>
   </g>
 
   <!-- Árbol -->
   <rect x="1062" y="300" width="16" height="90" rx="6" fill="#8a5a3b"/>
-  <circle cx="1070" cy="284" r="48" fill="#1b7342"/>
-  <circle cx="1040" cy="306" r="30" fill="#1b7342"/>
+  <circle cx="1070" cy="284" r="48" fill="#115430"/>
+  <circle cx="1040" cy="306" r="30" fill="#115430"/>
   <circle cx="1100" cy="304" r="32" fill="#2f8f59"/>
 
   <!-- Libro abierto y lápiz flotando -->
   <g transform="translate(660 236) rotate(-8)">
-    <path d="M0 10c22-10 44-10 60 4v52C44 52 22 52 0 62z" fill="#ffffff" stroke="#00646e" stroke-width="3"/>
-    <path d="M120 10c-22-10-44-10-60 4v52c16-14 38-14 60-4z" fill="#ffffff" stroke="#00646e" stroke-width="3"/>
-    <path d="M12 26h34M12 38h34M74 26h34M74 38h34" stroke="#c3cecd" stroke-width="3" stroke-linecap="round"/>
+    <path d="M0 10c22-10 44-10 60 4v52C44 52 22 52 0 62z" fill="#ffffff" stroke="#27ab97" stroke-width="3"/>
+    <path d="M120 10c-22-10-44-10-60 4v52c16-14 38-14 60-4z" fill="#ffffff" stroke="#09524c" stroke-width="3"/>
+    <path d="M12 26h34M12 38h34M74 26h34M74 38h34" stroke="#b4d8d0" stroke-width="3" stroke-linecap="round"/>
   </g>
   <g transform="translate(1000 200) rotate(35)">
     <rect x="0" y="0" width="70" height="14" rx="3" fill="#ffc928"/>
     <rect x="0" y="0" width="12" height="14" rx="3" fill="#e57373"/>
     <path d="M70 0l18 7-18 7z" fill="#f3d2a8"/>
-    <path d="M82 4.7l6 2.3-6 2.3z" fill="#4a5f62"/>
+    <path d="M82 4.7l6 2.3-6 2.3z" fill="#23403c"/>
   </g>
 
   <!-- Estrellas -->
@@ -68,18 +68,18 @@
   </g>
 
   <!-- Suelo: olas de abajo -->
-  <path d="M0 420c160-50 320-40 480-10s320 40 480 0 180-40 240-30v100H0z" fill="#0b4a52"/>
-  <path d="M0 450c180-30 340-20 520 6s340 20 480-6 160-20 200-14v44H0z" fill="#00646e"/>
-  <path d="M560 392c120-30 260-26 400-4s180 10 240 0v30H560z" fill="#dff3e6"/>
+  <path d="M0 420c160-50 320-40 480-10s320 40 480 0 180-40 240-30v100H0z" fill="#ff8a70"/>
+  <path d="M0 450c180-30 340-20 520 6s340 20 480-6 160-20 200-14v44H0z" fill="#27ab97"/>
+  <path d="M560 392c120-30 260-26 400-4s180 10 240 0v30H560z" fill="#aadb5e"/>
 
   <!-- Niñas y niños de la mano -->
-  <g stroke="#4a5f62" stroke-width="4" stroke-linecap="round" fill="none">
+  <g stroke="#23403c" stroke-width="4" stroke-linecap="round" fill="none">
     <path d="M668 352l26 4M736 356l26-2M802 354l28 2M870 356l28-2"/>
   </g>
   <!-- 1 -->
   <g>
-    <rect x="644" y="370" width="8" height="30" rx="4" fill="#4a5f62"/>
-    <rect x="660" y="370" width="8" height="30" rx="4" fill="#4a5f62"/>
+    <rect x="644" y="370" width="8" height="30" rx="4" fill="#23403c"/>
+    <rect x="660" y="370" width="8" height="30" rx="4" fill="#23403c"/>
     <path d="M638 340a18 18 0 0 1 36 0v34h-36z" fill="#ffc928"/>
     <circle cx="656" cy="318" r="17" fill="#f3d2a8"/>
     <path d="M639 316a17 17 0 0 1 34 0c-6-8-12-10-17-10s-11 2-17 10z" fill="#6b3f1f"/>
@@ -87,16 +87,16 @@
   </g>
   <!-- 2 -->
   <g>
-    <rect x="708" y="372" width="8" height="28" rx="4" fill="#00646e"/>
-    <rect x="724" y="372" width="8" height="28" rx="4" fill="#00646e"/>
-    <path d="M702 344a18 18 0 0 1 36 0v32h-36z" fill="#1b7342"/>
+    <rect x="708" y="372" width="8" height="28" rx="4" fill="#09524c"/>
+    <rect x="724" y="372" width="8" height="28" rx="4" fill="#09524c"/>
+    <path d="M702 344a18 18 0 0 1 36 0v32h-36z" fill="#115430"/>
     <circle cx="720" cy="322" r="17" fill="#8d5a3b"/>
-    <path d="M703 318c0-12 8-18 17-18s17 6 17 18c-4-4-10-6-17-6s-13 2-17 6z" fill="#10393f"/>
+    <path d="M703 318c0-12 8-18 17-18s17 6 17 18c-4-4-10-6-17-6s-13 2-17 6z" fill="#123c38"/>
   </g>
   <!-- 3 -->
   <g>
-    <rect x="774" y="370" width="8" height="30" rx="4" fill="#4a5f62"/>
-    <rect x="790" y="370" width="8" height="30" rx="4" fill="#4a5f62"/>
+    <rect x="774" y="370" width="8" height="30" rx="4" fill="#23403c"/>
+    <rect x="790" y="370" width="8" height="30" rx="4" fill="#23403c"/>
     <path d="M766 344a20 20 0 0 1 40 0l4 32h-48z" fill="#e57373"/>
     <circle cx="786" cy="320" r="17" fill="#e8b98a"/>
     <path d="M769 318a17 17 0 0 1 34 0c-4-6-10-9-17-9s-13 3-17 9z" fill="#c0612b"/>
@@ -104,20 +104,20 @@
   </g>
   <!-- 4 -->
   <g>
-    <rect x="842" y="372" width="8" height="28" rx="4" fill="#10393f"/>
-    <rect x="858" y="372" width="8" height="28" rx="4" fill="#10393f"/>
-    <path d="M836 344a18 18 0 0 1 36 0v32h-36z" fill="#0b4a52"/>
+    <rect x="842" y="372" width="8" height="28" rx="4" fill="#123c38"/>
+    <rect x="858" y="372" width="8" height="28" rx="4" fill="#123c38"/>
+    <path d="M836 344a18 18 0 0 1 36 0v32h-36z" fill="#123c38"/>
     <circle cx="854" cy="322" r="17" fill="#f3d2a8"/>
     <path d="M837 318c0-12 8-18 17-18s17 6 17 18c-5-5-11-7-17-7s-12 2-17 7z" fill="#e0b24a"/>
   </g>
   <!-- 5 -->
   <g>
-    <rect x="908" y="370" width="8" height="30" rx="4" fill="#4a5f62"/>
-    <rect x="924" y="370" width="8" height="30" rx="4" fill="#4a5f62"/>
+    <rect x="908" y="370" width="8" height="30" rx="4" fill="#23403c"/>
+    <rect x="924" y="370" width="8" height="30" rx="4" fill="#23403c"/>
     <path d="M900 344a20 20 0 0 1 40 0l4 32h-48z" fill="#ffc928"/>
     <circle cx="920" cy="320" r="17" fill="#6e4429"/>
-    <circle cx="920" cy="306" r="14" fill="#10393f"/>
-    <circle cx="905" cy="312" r="9" fill="#10393f"/>
-    <circle cx="935" cy="312" r="9" fill="#10393f"/>
+    <circle cx="920" cy="306" r="14" fill="#123c38"/>
+    <circle cx="905" cy="312" r="9" fill="#123c38"/>
+    <circle cx="935" cy="312" r="9" fill="#123c38"/>
   </g>
 </svg>

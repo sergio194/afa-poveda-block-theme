@@ -33,4 +33,5 @@ Diseño de referencia: Figma `https://www.figma.com/design/lS6WwjiFrPKd60cQTfXrK
 3. Abrir en el Editor del sitio las plantillas/partes tocadas: ningún bloque "no válido".
 4. Revisar a 390, 900 y 1280 px. Comparar con Figma.
 5. Contraste ≥ 4,5:1 en cualquier color de texto nuevo.
-6. Actualizar la spec (criterios de aceptación y tabla de refinamientos).
+6. Color: sin azules (se asocian a partidos e instituciones de Madrid) y sin fondos pastel. Sobre los fondos vivos, el texto va en la tinta (`accent`).
+7. Actualizar la spec (criterios de aceptación y tabla de refinamientos).
