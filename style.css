@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.41
+Version: 0.2.42
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -349,6 +349,9 @@ body:not(.home) .afa-header .menu-item-home > .wp-block-navigation-item__content
 }
 
 .afa-home-section-head__link a {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
 	text-decoration: none;
 }
 .afa-home-section-head__link a:hover {
@@ -560,15 +563,7 @@ a.afa-servicio-card__more:focus-visible,
 	overflow: hidden;
 	flex: 1 1 auto;
 }
-/* «Cargar más»: solo móvil (en escritorio basta «Ver noticias») */
-.afa-home-news .afa-home-news__more {
-	display: none !important;
-}
 @media (max-width: 781px) {
-	.afa-home-news .afa-home-news__more {
-		display: flex !important;
-		margin-top: var(--wp--preset--spacing--40);
-	}
 	.afa-home-news__list {
 		grid-template-columns: 1fr !important;
 	}
@@ -753,13 +748,6 @@ a.afa-servicio-card__more:focus-visible,
    theme.json no expresa: píldora activa vs resto, scroll horizontal de chips,
    placeholder 16:9 sin foto, paginación tipo Figma, migas ni relacionadas.
    ------------------------------------------------------------------------- */
-
-.afa-news-hero__eyebrow {
-	display: inline-block;
-	width: fit-content;
-	max-width: 100%;
-	margin-bottom: 0;
-}
 
 /* Contención: sin min-content que ensanche; en móvil no superar el viewport. */
 .afa-news {
@@ -2129,15 +2117,6 @@ body.page .afa-header .wp-block-navigation-item.current-menu-item a[href*="/serv
 }
 
 /* Banner de dudas: botón de contorno sobre sol suave (reparto del color, 0.2.37). */
-.afa-extra-dudas__btn-outline .wp-block-button__link {
-	border: 1px solid var(--wp--preset--color--contrast);
-	background-color: transparent;
-}
-.afa-extra-dudas__btn-outline .wp-block-button__link:hover {
-	background-color: var(--wp--preset--color--base);
-	color: var(--wp--preset--color--contrast);
-}
-
 .afa-listado-vacio {
 	color: var(--wp--preset--color--contrast-muted);
 }
@@ -4710,11 +4689,6 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 	width: fit-content;
 }
 
-/* Borde de 1 px (no 2 como el contorno de core): se compensa para llegar a 44 px. */
-.afa-extra-dudas__btn-outline .wp-block-button__link {
-	padding-block: 14px;
-}
-
 /* Apiladas en móvil, el alto de la columna se calculaba antes de estirarla (300 px de ancho
    intrínseco del SVG) y la etiqueta pisaba la ilustración: con ancho definido, coincide. */
 @media (max-width: 781px) {
@@ -4885,10 +4859,6 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 .afa-hazte-hero__eyebrow {
 	background-color: var(--wp--preset--color--magenta-soft) !important;
 	color: var(--wp--preset--color--accent) !important;
-}
-.afa-news-hero__eyebrow {
-	background-color: var(--wp--preset--color--soft-yellow) !important;
-	color: var(--wp--preset--color--contrast) !important;
 }
 
 /* «Qué hacemos por el cole»: seis fichas, tres tonos por fila, sin repetir el de arriba. */

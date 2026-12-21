@@ -42,7 +42,7 @@ $render_col = static function ( $items ) {
 <!-- /wp:image -->
 
 <!-- wp:heading {"fontSize":"xx-large","fontFamily":"heading"} -->
-<h2 class="wp-block-heading has-heading-font-family has-xx-large-font-size"><?php esc_html_e( '¿Qué hace el AFA?', 'afa-poveda' ); ?></h2>
+<h2 class="wp-block-heading has-heading-font-family has-xx-large-font-size"><?php esc_html_e( '¿Qué hace la AFA?', 'afa-poveda' ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 

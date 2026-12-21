@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Portada — Actualidad y Avisos
+ * Title: Portada — Actualidad y avisos
  * Slug: afa-poveda/home-avisos
  * Categories: posts, afa-poveda
  * Keywords: avisos, destacados, actualidad
@@ -13,7 +13,7 @@
 <div class="wp-block-group alignwide afa-home-avisos"><!-- wp:group {"className":"afa-home-section-head","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
 <div class="wp-block-group afa-home-section-head"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"fontSize":"xx-large","fontFamily":"heading"} -->
-<h2 class="wp-block-heading has-heading-font-family has-xx-large-font-size"><?php esc_html_e( 'Actualidad y Avisos', 'afa-poveda' ); ?></h2>
+<h2 class="wp-block-heading has-heading-font-family has-xx-large-font-size"><?php esc_html_e( 'Actualidad y avisos', 'afa-poveda' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"contrast-muted"} -->

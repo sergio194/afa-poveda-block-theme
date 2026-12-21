@@ -20,11 +20,11 @@
 
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"blockGap":"var:preset|spacing|40"}}} -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"afa-boton-socio"} -->
-<div class="wp-block-button afa-boton-socio"><a class="wp-block-button__link wp-element-button" href="/hazte-socio/"><?php esc_html_e( 'Hazte Socio Ahora', 'afa-poveda' ); ?></a></div>
+<div class="wp-block-button afa-boton-socio"><a class="wp-block-button__link wp-element-button" href="/hazte-socio/"><?php esc_html_e( 'Hazte socio', 'afa-poveda' ); ?></a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contacto/"><?php esc_html_e( 'Contactar con Vocalías', 'afa-poveda' ); ?></a></div>
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/contacto/"><?php esc_html_e( 'Contactar', 'afa-poveda' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->

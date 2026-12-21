@@ -59,7 +59,7 @@ $plugin_activo = function_exists( 'afa_padre_poveda_core_contract_version' );
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contacto/"><?php esc_html_e( 'Ir a Contacto', 'afa-poveda' ); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/contacto/"><?php esc_html_e( 'Contactar', 'afa-poveda' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --><?php endif; ?>
 

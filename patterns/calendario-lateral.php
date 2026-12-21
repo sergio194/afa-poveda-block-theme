@@ -23,7 +23,7 @@ $plugin_activo = function_exists( 'afa_padre_poveda_core_contract_version' );
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":2,"textColor":"base","fontSize":"x-large","fontFamily":"heading"} -->
-<h2 class="wp-block-heading has-base-color has-text-color has-heading-font-family has-x-large-font-size"><?php esc_html_e( 'Inscripciones Extraescolares', 'afa-poveda' ); ?></h2>
+<h2 class="wp-block-heading has-base-color has-text-color has-heading-font-family has-x-large-font-size"><?php esc_html_e( 'Inscripciones extraescolares', 'afa-poveda' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"base"} -->

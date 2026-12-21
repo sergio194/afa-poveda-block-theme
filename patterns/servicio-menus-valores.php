@@ -13,7 +13,7 @@ $pdf = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-pdf.svg' ) );
 ?>
 <!-- wp:group {"className":"afa-servicio-menus","style":{"border":{"radius":"12px"},"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|50"}},"backgroundColor":"base","layout":{"type":"constrained"}} -->
 <div class="wp-block-group afa-servicio-menus has-base-background-color has-background" style="border-radius:12px;padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"fontSize":"x-large","fontFamily":"heading"} -->
-<h2 class="wp-block-heading has-heading-font-family has-x-large-font-size"><?php esc_html_e( 'Valores Nutricionales y Menú', 'afa-poveda' ); ?></h2>
+<h2 class="wp-block-heading has-heading-font-family has-x-large-font-size"><?php esc_html_e( 'Valores nutricionales y menú', 'afa-poveda' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:group {"className":"afa-servicio-download","style":{"border":{"radius":"12px"},"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|40","right":"var:preset|spacing|40"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}},"backgroundColor":"surface-container"} -->
@@ -61,7 +61,7 @@ $pdf = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-pdf.svg' ) );
 <!-- /wp:group -->
 
 <!-- wp:heading {"level":3,"fontSize":"large","fontFamily":"heading"} -->
-<h3 class="wp-block-heading has-heading-font-family has-large-font-size"><?php esc_html_e( 'Composición Media Diaria', 'afa-poveda' ); ?></h3>
+<h3 class="wp-block-heading has-heading-font-family has-large-font-size"><?php esc_html_e( 'Composición media diaria', 'afa-poveda' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:columns {"className":"afa-servicio-stats","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|30","left":"var:preset|spacing|30"}}}} -->

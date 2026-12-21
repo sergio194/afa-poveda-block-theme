@@ -155,6 +155,7 @@ Como la junta, quiero un bloque final que invite a hacerse socio o contactar con
 | R5 | Iconos solo vía clases CSS | Bloque core `Icono` + colección `afa-poveda` en el listado del editor | Editable por voluntarios; requiere WP ≥ 7.1 |
 | R6 | Layout avisos siempre 1+2 con fotos en todas | 0 oculto · 1 ancha · 2 cols · 3 = foto solo en destacado; laterales sin imagen (Figma Event 2/3) | Coincide con HOME; evita estirar la primera |
 | R7 | Botón con borde «Leer más» en noticias y «Más información» en avisos | Enlace de texto «Leer más» de 44 px en todas las tarjetas de entradas (también en el listado de noticias, sin «→»); «Ver más» de servicios con el mismo estilo | Mismo contenido, mismo control. Título e imagen ya enlazan (2026-12-21) |
+| R8 | «Cargar más noticias» en móvil, «Hazte Socio Ahora», «Contactar con Vocalías», títulos con mayúsculas | Sin «Cargar más» (queda «Ver noticias», de 44 px; cambia FR-005), «Hazte socio», «Contactar», mayúscula solo inicial. En el resto del sitio: listado «Noticias», sin «Preguntas frecuentes» ni «Ver guía de inscripción» (no existían) | Cada botón dice adónde lleva y la misma acción se llama igual (2026-12-21) |
 
 ## Alcance fuera
 

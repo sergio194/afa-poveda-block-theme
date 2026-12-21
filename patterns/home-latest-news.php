@@ -13,7 +13,7 @@
 <div class="wp-block-group alignwide afa-home-news"><!-- wp:group {"className":"afa-home-section-head","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
 <div class="wp-block-group afa-home-section-head"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|20"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"fontSize":"xx-large","fontFamily":"heading"} -->
-<h2 class="wp-block-heading has-heading-font-family has-xx-large-font-size"><?php esc_html_e( 'Últimas Noticias', 'afa-poveda' ); ?></h2>
+<h2 class="wp-block-heading has-heading-font-family has-xx-large-font-size"><?php esc_html_e( 'Últimas noticias', 'afa-poveda' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"contrast-muted"} -->
@@ -46,11 +46,5 @@
 <p><?php esc_html_e( 'No hay noticias que mostrar todavía.', 'afa-poveda' ); ?></p>
 <!-- /wp:paragraph -->
 <!-- /wp:query-no-results --></div>
-<!-- /wp:query -->
-
-<!-- wp:buttons {"className":"afa-home-news__more","layout":{"type":"flex","justifyContent":"center"}} -->
-<div class="wp-block-buttons afa-home-news__more"><!-- wp:button {"className":"is-style-outline"} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/noticias/"><?php esc_html_e( 'Cargar más noticias', 'afa-poveda' ); ?></a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons --></div>
+<!-- /wp:query --></div>
 <!-- /wp:group -->

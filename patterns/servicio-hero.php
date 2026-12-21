@@ -16,7 +16,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"textColor":"base","fontSize":"huge","fontFamily":"heading"} -->
-<h1 class="wp-block-heading has-base-color has-text-color has-heading-font-family has-huge-font-size"><?php esc_html_e( 'Comedor Escolar', 'afa-poveda' ); ?></h1>
+<h1 class="wp-block-heading has-base-color has-text-color has-heading-font-family has-huge-font-size"><?php esc_html_e( 'Comedor escolar', 'afa-poveda' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"base","fontSize":"large"} -->

@@ -18,7 +18,7 @@ $illu = esc_url( afa_poveda_asset_uri( 'assets/icons/hazte-hero-illustration.svg
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1,"fontSize":"huge","fontFamily":"heading"} -->
-<h1 class="wp-block-heading has-heading-font-family has-huge-font-size"><?php esc_html_e( 'Hazte Socia/o', 'afa-poveda' ); ?></h1>
+<h1 class="wp-block-heading has-heading-font-family has-huge-font-size"><?php esc_html_e( 'Hazte socia/o', 'afa-poveda' ); ?></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"contrast-muted","fontSize":"large"} -->

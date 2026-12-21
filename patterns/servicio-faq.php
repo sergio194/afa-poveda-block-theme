@@ -11,7 +11,7 @@
 ?>
 <!-- wp:group {"className":"afa-servicio-faq","style":{"border":{"radius":"12px"},"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|40"}},"backgroundColor":"base","layout":{"type":"constrained"}} -->
 <div class="wp-block-group afa-servicio-faq has-base-background-color has-background" style="border-radius:12px;padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"fontSize":"x-large","fontFamily":"heading"} -->
-<h2 class="wp-block-heading has-heading-font-family has-x-large-font-size"><?php esc_html_e( 'Preguntas Frecuentes', 'afa-poveda' ); ?></h2>
+<h2 class="wp-block-heading has-heading-font-family has-x-large-font-size"><?php esc_html_e( 'Preguntas frecuentes', 'afa-poveda' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:details {"showContent":true,"className":"afa-servicio-faq__item"} -->

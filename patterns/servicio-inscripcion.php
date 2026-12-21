@@ -52,7 +52,7 @@ $clock = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-clock.svg' ) );
 
 <!-- wp:buttons {"className":"afa-servicio-inscripcion__cta"} -->
 <div class="wp-block-buttons afa-servicio-inscripcion__cta"><!-- wp:button {"backgroundColor":"base","textColor":"primary","width":100} -->
-<div class="wp-block-button has-custom-width wp-block-button__width-100"><a class="wp-block-button__link has-primary-color has-base-background-color has-text-color has-background wp-element-button" href="/contacto/"><?php esc_html_e( 'Inscribirse Ahora', 'afa-poveda' ); ?></a></div>
+<div class="wp-block-button has-custom-width wp-block-button__width-100"><a class="wp-block-button__link has-primary-color has-base-background-color has-text-color has-background wp-element-button" href="/contacto/"><?php esc_html_e( 'Inscribirse ahora', 'afa-poveda' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 

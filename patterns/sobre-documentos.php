@@ -46,7 +46,7 @@ $render_doc = static function ( $doc, $pdf ) {
 ?>
 <!-- wp:group {"align":"wide","className":"afa-docs","style":{"spacing":{"blockGap":"var:preset|spacing|40"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignwide afa-docs"><!-- wp:heading {"fontSize":"xx-large","fontFamily":"heading"} -->
-<h2 class="wp-block-heading has-heading-font-family has-xx-large-font-size"><?php esc_html_e( 'Documentos y Estatutos', 'afa-poveda' ); ?></h2>
+<h2 class="wp-block-heading has-heading-font-family has-xx-large-font-size"><?php esc_html_e( 'Documentos y estatutos', 'afa-poveda' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:columns {"className":"afa-docs__grid","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|40","left":"var:preset|spacing|40"}}}} -->

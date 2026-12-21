@@ -20,11 +20,7 @@
 
 <!-- wp:buttons {"className":"afa-servicios-cta__buttons","style":{"spacing":{"blockGap":"var:preset|spacing|40"}}} -->
 <div class="wp-block-buttons afa-servicios-cta__buttons"><!-- wp:button {"backgroundColor":"primary","textColor":"base","className":"is-style-fill"} -->
-<div class="wp-block-button is-style-fill"><a class="wp-block-button__link has-base-color has-primary-background-color has-text-color has-background wp-element-button" href="/contacto/"><?php esc_html_e( 'Contactar ahora', 'afa-poveda' ); ?></a></div>
-<!-- /wp:button -->
-
-<!-- wp:button {"className":"is-style-outline afa-servicios-cta__btn-outline","textColor":"contrast"} -->
-<div class="wp-block-button is-style-outline afa-servicios-cta__btn-outline"><a class="wp-block-button__link has-contrast-color has-text-color wp-element-button" href="/contacto/"><?php esc_html_e( 'Preguntas frecuentes', 'afa-poveda' ); ?></a></div>
+<div class="wp-block-button is-style-fill"><a class="wp-block-button__link has-base-color has-primary-background-color has-text-color has-background wp-element-button" href="/contacto/"><?php esc_html_e( 'Contactar', 'afa-poveda' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->

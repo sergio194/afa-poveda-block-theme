@@ -14,7 +14,7 @@ $check = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-check.svg' ) );
 ?>
 <!-- wp:group {"className":"afa-servicio-alimentacion","style":{"border":{"radius":"12px"},"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50","left":"var:preset|spacing|50","right":"var:preset|spacing|50"},"blockGap":"var:preset|spacing|40"}},"backgroundColor":"base","layout":{"type":"constrained"}} -->
 <div class="wp-block-group afa-servicio-alimentacion has-base-background-color has-background" style="border-radius:12px;padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)"><!-- wp:heading {"textColor":"primary","fontSize":"x-large","fontFamily":"heading"} -->
-<h2 class="wp-block-heading has-primary-color has-text-color has-heading-font-family has-x-large-font-size"><?php esc_html_e( 'Alimentación Saludable', 'afa-poveda' ); ?></h2>
+<h2 class="wp-block-heading has-primary-color has-text-color has-heading-font-family has-x-large-font-size"><?php esc_html_e( 'Alimentación saludable', 'afa-poveda' ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"contrast-muted"} -->
@@ -29,7 +29,7 @@ $check = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-check.svg' ) );
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"fontSize":"medium","fontFamily":"heading"} -->
-<h3 class="wp-block-heading has-heading-font-family has-medium-font-size"><?php esc_html_e( '100% Equilibrado', 'afa-poveda' ); ?></h3>
+<h3 class="wp-block-heading has-heading-font-family has-medium-font-size"><?php esc_html_e( '100% equilibrado', 'afa-poveda' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"contrast-muted","fontSize":"small"} -->
@@ -45,7 +45,7 @@ $check = esc_url( afa_poveda_asset_uri( 'assets/icons/icon-check.svg' ) );
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"fontSize":"medium","fontFamily":"heading"} -->
-<h3 class="wp-block-heading has-heading-font-family has-medium-font-size"><?php esc_html_e( 'Control de Alérgenos', 'afa-poveda' ); ?></h3>
+<h3 class="wp-block-heading has-heading-font-family has-medium-font-size"><?php esc_html_e( 'Control de alérgenos', 'afa-poveda' ); ?></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"contrast-muted","fontSize":"small"} -->

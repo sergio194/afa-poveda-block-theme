@@ -15,16 +15,12 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"contrast"} -->
-<p class="has-contrast-color has-text-color"><?php esc_html_e( 'Consulta nuestra guía de preguntas frecuentes o contacta directamente con el coordinador de actividades.', 'afa-poveda' ); ?></p>
+<p class="has-contrast-color has-text-color"><?php esc_html_e( 'Escríbenos y la coordinación de actividades te ayudará.', 'afa-poveda' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"afa-extra-dudas__buttons"} -->
 <div class="wp-block-buttons afa-extra-dudas__buttons"><!-- wp:button {"backgroundColor":"primary","textColor":"base"} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-base-color has-primary-background-color has-text-color has-background wp-element-button" href="/servicios/"><?php esc_html_e( 'Ver guía de inscripción', 'afa-poveda' ); ?></a></div>
-<!-- /wp:button -->
-
-<!-- wp:button {"className":"is-style-outline afa-extra-dudas__btn-outline","textColor":"contrast"} -->
-<div class="wp-block-button is-style-outline afa-extra-dudas__btn-outline"><a class="wp-block-button__link has-contrast-color has-text-color wp-element-button" href="/contacto/"><?php esc_html_e( 'Contactar con AFA', 'afa-poveda' ); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link has-base-color has-primary-background-color has-text-color has-background wp-element-button" href="/contacto/"><?php esc_html_e( 'Contactar', 'afa-poveda' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
