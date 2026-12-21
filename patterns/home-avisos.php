@@ -36,7 +36,7 @@
 
 <!-- wp:post-excerpt {"moreText":"","excerptLength":28} /-->
 
-<!-- wp:read-more {"content":"Más información","className":"afa-home-aviso-card__more"} /--></div>
+<!-- wp:read-more {"content":"Leer más","className":"afa-home-aviso-card__more"} /--></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- /wp:post-template -->
@@ -59,7 +59,7 @@
 
 <!-- wp:post-excerpt {"moreText":"","excerptLength":18} /-->
 
-<!-- wp:read-more {"content":"Más información","className":"afa-home-aviso-card__more"} /--></div>
+<!-- wp:read-more {"content":"Leer más","className":"afa-home-aviso-card__more"} /--></div>
 <!-- /wp:group -->
 <!-- /wp:post-template -->
 

@@ -154,6 +154,7 @@ Como la junta, quiero un bloque final que invite a hacerse socio o contactar con
 | R4 | Textos de ejemplo de avisos/noticias | Contenido real o de demostración en WP | La portada es plantilla/pattern, no copy fijo de marketing |
 | R5 | Iconos solo vía clases CSS | Bloque core `Icono` + colección `afa-poveda` en el listado del editor | Editable por voluntarios; requiere WP ≥ 7.1 |
 | R6 | Layout avisos siempre 1+2 con fotos en todas | 0 oculto · 1 ancha · 2 cols · 3 = foto solo en destacado; laterales sin imagen (Figma Event 2/3) | Coincide con HOME; evita estirar la primera |
+| R7 | Botón con borde «Leer más» en noticias y «Más información» en avisos | Enlace de texto «Leer más» de 44 px en todas las tarjetas de entradas (también en el listado de noticias, sin «→»); «Ver más» de servicios con el mismo estilo | Mismo contenido, mismo control. Título e imagen ya enlazan (2026-12-21) |
 
 ## Alcance fuera
 

@@ -469,7 +469,7 @@ function afa_poveda_news_main_query( $query ) {
 add_action( 'pre_get_posts', 'afa_poveda_news_main_query' );
 
 /**
- * Nombre accesible distinto en «Leer más» / «Más información» del query loop (AA).
+ * Nombre accesible distinto en «Leer más» / «Ver más» del query loop (AA).
  *
  * @param string $block_content HTML del bloque.
  * @param array  $block         Bloque parseado.
