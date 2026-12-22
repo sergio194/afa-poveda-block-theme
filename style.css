@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.42
+Version: 0.2.43
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -4899,3 +4899,137 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 .has-magenta-soft-background-color.has-magenta-color,
 .has-primary-soft-background-color,
 .afa-home-access__item :is(a, p, svg) { color: var(--wp--preset--color--accent) !important; }
+
+/*
+ * Configurador: botón de pago y hoja para imprimir (plugin spec 031, contrato §15 v1.21.0).
+ * La hoja solo se ve en papel: el plugin oculta el resto de la página. theme.json no llega a la
+ * impresión ni a tablas. Sin márgenes de página para que el navegador no añada la dirección y la fecha.
+ */
+.afa-core-configurador__pagar.wp-element-button {
+	display: block;
+	text-align: center;
+	background-color: var(--wp--preset--color--base);
+	color: var(--wp--preset--color--primary);
+}
+.afa-core-configurador__pagar.wp-element-button[hidden] {
+	display: none;
+}
+.afa-core-configurador__pagar.wp-element-button:focus-visible {
+	outline-color: var(--wp--preset--color--base);
+}
+.afa-core-configurador__agenda-botones a.afa-core-configurador__pagar {
+	display: flex;
+	padding-block: 0; /* misma altura que los demás botones de la hoja */
+	background-color: var(--wp--preset--color--primary);
+	color: var(--wp--preset--color--base);
+}
+@page afa-semana {
+	size: A4 portrait;
+	margin: 0;
+}
+@media print {
+	body.afa-core-imprime-semana {
+		background: none;
+	}
+	.afa-core-configurador-hoja {
+		page: afa-semana;
+		padding: 16mm 14mm;
+		color: var(--wp--preset--color--contrast);
+		font-family: var(--wp--preset--font-family--body, inherit);
+		font-size: 10.5pt;
+		line-height: 1.4;
+		-webkit-print-color-adjust: exact;
+		print-color-adjust: exact;
+	}
+	.afa-core-configurador-hoja p {
+		margin: 0;
+	}
+	.afa-core-configurador-hoja__cabecera {
+		display: flex;
+		align-items: center;
+		gap: 6mm;
+		padding-bottom: 5mm;
+		margin-bottom: 7mm;
+		border-bottom: 1.5pt solid var(--wp--preset--color--primary);
+	}
+	.afa-core-configurador-hoja__logo {
+		width: auto;
+		max-width: 50mm;
+		height: 18mm;
+		object-fit: contain;
+	}
+	.afa-core-configurador-hoja__sitio,
+	.afa-core-configurador-hoja__fecha {
+		font-size: 9pt;
+		color: var(--wp--preset--color--contrast-muted);
+	}
+	.afa-core-configurador-hoja__titulo {
+		font-family: var(--wp--preset--font-family--heading);
+		font-size: 18pt;
+		font-weight: 700;
+		line-height: 1.2;
+	}
+	.afa-core-configurador-hoja table {
+		width: 100%;
+		border-collapse: collapse;
+		margin: 0 0 8mm;
+		break-inside: avoid;
+	}
+	.afa-core-configurador-hoja__semana {
+		table-layout: fixed;
+	}
+	.afa-core-configurador-hoja__semana th,
+	.afa-core-configurador-hoja__semana td {
+		border: 0.75pt solid var(--wp--preset--color--outline);
+		padding: 2mm;
+		text-align: center;
+		vertical-align: middle;
+		overflow-wrap: anywhere;
+	}
+	.afa-core-configurador-hoja__semana th {
+		background-color: var(--wp--preset--color--surface-container);
+		font-size: 9pt;
+	}
+	.afa-core-configurador-hoja__semana tbody tr {
+		height: 20mm;
+	}
+	.afa-core-configurador-hoja__ocupada {
+		background-color: var(--wp--preset--color--surface-high);
+		font-size: 9.5pt;
+		font-weight: 700;
+	}
+	.afa-core-configurador-hoja__cuotas th,
+	.afa-core-configurador-hoja__cuotas td {
+		padding: 2.5mm 2mm;
+		border-bottom: 0.75pt solid var(--wp--preset--color--outline);
+		text-align: left;
+		vertical-align: top;
+	}
+	.afa-core-configurador-hoja__cuotas thead th {
+		font-size: 9pt;
+		color: var(--wp--preset--color--contrast-muted);
+	}
+	.afa-core-configurador-hoja__cuotas td:nth-child(3) {
+		white-space: nowrap;
+	}
+	.afa-core-configurador-hoja__cuotas tr > :last-child {
+		text-align: right;
+		white-space: nowrap;
+	}
+	.afa-core-configurador-hoja__cuotas tfoot th,
+	.afa-core-configurador-hoja__cuotas tfoot td {
+		border-bottom: 0;
+		border-top: 1.5pt solid var(--wp--preset--color--primary);
+		font-size: 14pt;
+		font-weight: 700;
+	}
+	.afa-core-configurador-hoja__aviso {
+		font-size: 9pt;
+		color: var(--wp--preset--color--contrast-muted);
+	}
+	.afa-core-configurador-hoja .afa-core-configurador-hoja__pago {
+		margin-top: 5mm;
+		font-weight: 700;
+		overflow-wrap: anywhere;
+	}
+}
