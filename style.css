@@ -6,7 +6,7 @@ Description: Tema de bloques a medida para la Asociación de Familias del CEIP P
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 7.4
-Version: 0.2.43
+Version: 0.2.44
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: afa-poveda
@@ -767,6 +767,7 @@ a.afa-servicio-card__more:focus-visible,
 }
 
 .afa-news-hero .wp-block-heading,
+.afa-news-hero .wp-block-query-title,
 .afa-news-hero p {
 	max-width: 100%;
 	overflow-wrap: anywhere;

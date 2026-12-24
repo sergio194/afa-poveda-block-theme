@@ -7,6 +7,10 @@ y el proyecto sigue [Versionado Semántico](https://semver.org/lang/es/).
 
 ## [Unreleased]
 
+### Corregido
+- Buscador: el título visible es «Resultados de búsqueda para…», no «Noticias», y la página tiene un solo H1 (0.2.44).
+- Calendario: la tarjeta «Destacado» ya no dice que el plazo de extraescolares está abierto, porque es un texto fijo y seguía saliendo con la inscripción cerrada (0.2.44).
+
 ### Cambiado
 - El bloque «¿Quieres participar en la comunidad?» de la portada cambia el fondo amarillo por turquesa claro `#ccefe8`, sobre el que el botón «Hazte Socio Ahora» no choca (0.2.40).
 - Paleta «turquesa y coral» (0.2.39), elegida tras probar varias: fondos vivos en lugar de suaves (turquesa `#5fd0bc`, amarillo `#ffd23f`, lima `#aadb5e`, coral `#ff9f89`), turquesa hondo `#09524c` para botones y enlaces, coral `#c9361a` para «Hazte socio» y texto en tinta verde `#123c38` sobre los fondos. La cabecera de la portada, el pie, el panel de la cuota, la inscripción de los servicios, la tarjeta destacada y el aviso lateral pasan a fondo claro o vivo con texto oscuro, sin bloques oscuros. Sin azules. Sustituye a la paleta «Plumín». Los textos revisados cumplen 4,5:1.

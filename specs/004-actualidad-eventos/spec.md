@@ -178,6 +178,7 @@ Como lectora que acaba un artículo, quiero ver otras noticias relacionadas, par
 | R16 | Toolbar en caja con borde/fondo | Fila sin contenedor card | Reduce carga visual junto al hero |
 | R17 | Buscador «Buscar noticias…» en la toolbar del archivo | Solo filtros; búsqueda vía lupa de cabecera | Evita duplicar el patrón global de búsqueda (spec 001) |
 | R18 | Pattern PHP `noticias-toolbar` | Template part `parts/noticias-toolbar.html` | La junta edita píldoras en Apariencia → Editor → Partes |
+| R19 | Resultados de búsqueda con la cabecera del archivo («Noticias») | H1 visible «Resultados de búsqueda para…» en `search.html` | El título correcto estaba oculto, había dos H1 y no se sabía que era una búsqueda (QA 2026-12-24) |
 
 ## Alcance fuera
 

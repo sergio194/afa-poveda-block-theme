@@ -5,7 +5,7 @@
  * Categories: posts, afa-poveda
  * Keywords: noticias, actualidad, archivo
  * Description: Titular Noticias y texto de apoyo del archivo.
- * Template Types: home, archive, search, index
+ * Template Types: home, archive, index
  *
  * @package afa-poveda
  */
