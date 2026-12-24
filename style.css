@@ -4901,23 +4901,37 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 .afa-home-access__item :is(a, p, svg) { color: var(--wp--preset--color--accent) !important; }
 
 /*
- * Configurador: botón de pago y hoja para imprimir (plugin spec 031, contrato §15 v1.21.0).
+ * Configurador: inscripción en otra web y hoja para imprimir (plugin spec 031, contrato §15 v1.21.0).
  * La hoja solo se ve en papel: el plugin oculta el resto de la página. theme.json no llega a la
  * impresión ni a tablas. Sin márgenes de página para que el navegador no añada la dirección y la fecha.
  */
-.afa-core-configurador__pagar.wp-element-button {
+.afa-core-configurador__externo.wp-element-button {
 	display: block;
 	text-align: center;
 	background-color: var(--wp--preset--color--base);
 	color: var(--wp--preset--color--primary);
 }
-.afa-core-configurador__pagar.wp-element-button[hidden] {
+.afa-core-configurador__externo.wp-element-button[hidden] {
 	display: none;
 }
-.afa-core-configurador__pagar.wp-element-button:focus-visible {
+.afa-core-configurador__aparte {
+	grid-column: 1 / -1;
+	font-size: var(--wp--preset--font-size--small);
+}
+.afa-core-configurador__aparte p {
+	margin: 0;
+}
+.afa-core-configurador__aparte a {
+	display: inline-block;
+	padding-block: var(--wp--preset--spacing--20);
+	color: inherit;
+	font-weight: 700;
+	text-decoration: underline;
+}
+.afa-core-configurador__externo.wp-element-button:focus-visible {
 	outline-color: var(--wp--preset--color--base);
 }
-.afa-core-configurador__agenda-botones a.afa-core-configurador__pagar {
+.afa-core-configurador__agenda-botones a.afa-core-configurador__externo {
 	display: flex;
 	padding-block: 0; /* misma altura que los demás botones de la hoja */
 	background-color: var(--wp--preset--color--primary);
@@ -5027,7 +5041,7 @@ body:not(.home) .afa-header .afa-menu-movil__nav .menu-item-home > .wp-block-nav
 		font-size: 9pt;
 		color: var(--wp--preset--color--contrast-muted);
 	}
-	.afa-core-configurador-hoja .afa-core-configurador-hoja__pago {
+	.afa-core-configurador-hoja .afa-core-configurador-hoja__enlace {
 		margin-top: 5mm;
 		font-weight: 700;
 		overflow-wrap: anywhere;
